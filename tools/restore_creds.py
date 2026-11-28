@@ -41,7 +41,9 @@ def restore():
         json.dump(tok, open(os.path.join(TOKENS_DIR, f"{name}.json"), "w"))
     if "fb_tokens" in bundle:
         json.dump(bundle["fb_tokens"], open(os.path.join(YT_DIR, "fb_tokens.json"), "w"), indent=2)
-    print(f"restored client.json, {len(bundle.get('yt_tokens', {}))} YouTube tokens, fb_tokens.json")
+    if "buffer_token" in bundle:
+        json.dump(bundle["buffer_token"], open(os.path.join(YT_DIR, "buffer_token.json"), "w"), indent=2)
+    print(f"restored client.json, {len(bundle.get('yt_tokens', {}))} YouTube tokens, fb_tokens.json, buffer_token.json")
 
 
 def save():
@@ -58,6 +60,9 @@ def save():
     fbp = os.path.join(YT_DIR, "fb_tokens.json")
     if os.path.exists(fbp):
         bundle["fb_tokens"] = json.load(open(fbp))
+    bufp = os.path.join(YT_DIR, "buffer_token.json")
+    if os.path.exists(bufp):
+        bundle["buffer_token"] = json.load(open(bufp))
 
     tmp = "/tmp/ai-videos-secrets.json"
     json.dump(bundle, open(tmp, "w"), indent=2)
