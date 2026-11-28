@@ -1,0 +1,30 @@
+SMALL WIN FILMS · YOUTUBE SHORT · WHEN YOU REWRITE ONE EMAIL SIX TIMES
+Format: YouTube Short · 0:32 · 1080x1920 full bleed · music and SFX only (no voice)
+Files: SmallWinFilms_youtube-short_rewrite-one-email.mp4 · SmallWinFilms_youtube-short-cover_rewrite-one-email.png
+Schedule: Tue 1 Dec 2026, 01:00 WAT (2026-12-01T00:00:00Z)
+
+TITLE (54 characters)
+When You Rewrite One Email Six Times | Short Film
+
+DESCRIPTION
+He typed the truth six times, deleted every draft, and sent two safe words instead. Then his screen lit up.
+
+Small stories. Small wins.
+
+#shorts #shortfilm #animation #relatable
+
+TAGS
+when you rewrite an email, short film, animated short film, small win films, relatable animation, heartbreak short film, unspoken feelings, late night email, short animation, emotional short film
+
+UPLOAD SETTINGS
+Audience: No, it's not made for kids
+Category: Film & Animation
+Altered or synthetic content (AI use): No
+Video language: English
+Related video: None (standalone Short)
+Playlist: Small Win Films Shorts
+Pinned comment: What is the longest message you deleted and replaced with "hope you're good"?
+
+UPLOAD STEPS
+1. Schedule via tools/yt_upload.py for 2026-12-01T00:00:00Z (Tue 1 Dec 01:00 WAT).
+2. Post the pinned comment once live.

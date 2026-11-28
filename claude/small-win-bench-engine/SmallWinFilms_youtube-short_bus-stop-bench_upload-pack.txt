@@ -1,0 +1,30 @@
+SMALL WIN FILMS · YOUTUBE SHORT · HE FIXED THE BUS STOP BENCH AT NIGHT
+Format: YouTube Short · 0:33 · 1080x1920 full bleed · music and SFX only (no voice)
+Files: SmallWinFilms_youtube-short_bus-stop-bench.mp4 · SmallWinFilms_youtube-short-cover_bus-stop-bench.png
+Schedule: Fri 4 Dec 2026, 22:00 WAT (2026-12-04T21:00:00Z)
+
+TITLE (53 characters)
+He Fixed the Bus Stop Bench at Night | Short Film
+
+DESCRIPTION
+A broken bus stop bench sat in the rain for weeks. At midnight, nobody was watching.
+
+Small stories. Small wins.
+
+#shorts #shortfilm #animation #kindness
+
+TAGS
+short film, animated short film, small win films, kindness short film, quiet generosity, bad day short film, emotional short film, night shift, animated story, wholesome animation
+
+UPLOAD SETTINGS
+Audience: No, it's not made for kids
+Category: Film & Animation
+Altered or synthetic content (AI use): No
+Video language: English
+Related video: None (standalone Short)
+Playlist: Small Win Films Shorts
+Pinned comment: Have you ever noticed something fixed or helped out and never knew who did it?
+
+UPLOAD STEPS
+1. Schedule via tools/yt_upload.py for 2026-12-04T21:00:00Z (Fri 4 Dec 22:00 WAT).
+2. Post the pinned comment once live.

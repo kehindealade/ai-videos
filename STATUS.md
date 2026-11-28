@@ -14,21 +14,21 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
 - Thu 26 Nov: Black Friday Reel "50% OFF of what?" 15:00 (Money Map FB); "First paycheck" Reel (v2-qa, Numbers ep 2) 15:00 (Small Win FB, scheduled via API)
 - Fri 27 Nov: "Everybody goes out except me" Reel 15:00 (Small Win FB, scheduled via API); coffee Reel 16:00 (Money Map FB, moved from 14:00); heartbreak Short 22:00 (Small Win YT); printer ink Short 22:00 (Money Map YT, moved from Mon 30 Nov)
 - Sun 29 Nov 16:00: "3 alarms" Reel (Small Win FB, scheduled via API); "2027 tax brackets" Reel (Money Map FB, scheduled via API, moved from Thu 3 Dec)
-- Tue 1 Dec: national debt long 20:00 (Money Map YT, moved from 15:00); group chat Reel 23:00 (Small Win FB, scheduled via API)
-- Thu 3 Dec 01:00: debt Short A (Money Map YT, moved from Wed 2 Dec 18:00); Sat 5 Dec 17:00: debt Short B (Money Map YT, moved from 15:00)
+- Tue 1 Dec: national debt long 20:00 (Money Map YT, moved from 15:00); Email Short "When You Rewrite One Email Six Times" 01:00 (Small Win YT, iX1l6Yxhjes, QA-passed and scheduled via API); group chat Reel 23:00 (Small Win FB, scheduled via API); Printer Ink Reel "Why Is Printer Ink So Expensive?" 23:00 (Money Map FB, QA-passed and uploaded to Drive for Meta Business Suite)
+- Thu 3 Dec 01:00: debt Short A (Money Map YT, moved from Wed 2 Dec 18:00); Fri 4 Dec 22:00: Bus Stop Bench Short "He Fixed the Bus Stop Bench at Night" (Small Win YT, 7CFb-2RVV2c, QA-passed and scheduled via API); Sat 5 Dec 17:00: debt Short B (Money Map YT, moved from 15:00)
 - Thu 3 Dec 15:00: "Why is rent so expensive?" Reel (Money Map FB, scheduled via API, moved from Thu 10 Dec); "Wave back at someone who wasn't waving" Reel (Small Win FB, scheduled via API, moved from Wed 9 Dec)
-- Sat 28 Nov 17:00: Two Cups Short (Small Win YT, EEBA9t7TRa4, uploaded and scheduled via API)
+- Sat 28 Nov 17:00: Two Cups Short (Small Win YT, EEBA9t7TRa4, live)
 - Sun 6 Dec 16:00: Christmas film "She Never Knocked" (Small Win YT, ArNDjYgSFME, uploaded and scheduled via API with thumbnail); Tue 8 Dec 01:00 its Short 1 "She Drove to His House Every Christmas Eve" (03QiAzUZifc, uploaded and scheduled via API). Shorts 2 and 3 held, not deleted (Kenny, 26 Nov 2026)
 - Tue 8 Dec 01:00: RAM Short (Money Map YT, z-taMuhMGgc, uploaded and scheduled via API with .srt, moved to US evening Shorts wave)
 - Sun 6 Dec 16:00: Social Security long (Money Map YT, 4oTBvpeAqP8, uploaded and scheduled via API with thumbnail and .srt, moved from Sun 13 Dec to fill Q4 Sunday slot); Thu 10 Dec 01:00 its Short 1 (WgSmdcw9kcU, uploaded and scheduled via API with .srt; Short 2 held)
 - Sun 13 Dec 16:00: Credit card rewards long (Money Map YT, ErGLZU3dLyQ, uploaded and scheduled via API with thumbnail and .srt, moved to top Q4 Sunday slot); Wed 16 Dec 01:00 its Short 2 "Who Pays for Credit Card Rewards?" (VYUScjVzNM0, uploaded and scheduled via API with .srt; Short 1 held)
 - Sun 13 Dec 16:00: "Every Sunday at 6, She Called" film (Small Win YT, 0AeHk21YU70, uploaded and scheduled via API with thumbnail, moved to top Sunday slot); Tue 15 Dec 01:00 its Short (pX2_fmfqrac, uploaded and scheduled via API)
 - Sun 20 Dec 16:00: "The pay later hangover" Reel (Money Map FB, scheduled via API, moved from Sun 27 Dec to fit Meta 29-day window and hit pre-Christmas peak)
-- Held, unposted: betting set (long and two Shorts, Paper look), duplicate meal Reel (Kenny was told to delete it), $39 coffee Short (to reschedule)
+- Held, unposted: betting set (long and two Shorts, Paper look), duplicate meal Reel (Kenny was told to delete it), $39 coffee Short (to schedule Mon 30 Nov 18:00)
 
 ## Open build work (claude/build-plan-2026-11-24.md)
 - Conversation 8: Small Win Films "Numbers that say everything" eps 2 to 4. Ep 2 ("First paycheck") fixed and PASSED claude/qa-gate.md on 26 Nov 2026 (-16.6 LUFS, -1.9 dBTP, all 9 manual checks yes; waiting for Kenny's go to upload the fixed render to Drive AI videos/Renders; planned Tue 15 Dec 23:00 Small Win FB). Eps 3 (gym card, Thu 31 Dec 15:00) and 4 (last day, Tue 5 Jan 23:00) scripted, waiting for Kenny's go.
-- Conversation 9: three standalone Small Win Films Shorts (email rewritten six times, bus stop bench, moving out). Scripts need resending for Kenny's go. Not started.
+- Conversation 9: IN PROGRESS (28 Nov 2026). Email Short (iX1l6Yxhjes, Tue 1 Dec 01:00) and Bus Stop Bench Short (7CFb-2RVV2c, Fri 4 Dec 22:00) built, QA-passed, uploaded to Drive and scheduled via API. Moving out Short optional.
 - Conversation 5 (optional): "How Mortgage Rates Work" long plus one Short. Not started.
 - "Why is it so expensive?" ep 3 cars (promised on the RAM end card), Lego last.
 - Facebook Christmas Reel (optional).
