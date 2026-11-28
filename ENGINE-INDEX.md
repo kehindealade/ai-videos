@@ -52,6 +52,7 @@ General pattern: pycairo draws each frame, frames are piped to ffmpeg, audio is 
 | tools/buffer_reels.py | Buffer GraphQL API scheduler for Facebook Reels and TikTok |
 | tools/fb_stats.py | Meta Graph API v21.0 Facebook Page and Reels analytics reporter + permanent Page token exchanger |
 | tools/tiktok_stats.py | Buffer GraphQL API TikTok analytics reporter (saves CSVs to claude/yt-stats/out/tiktok/) |
+| tools/trends.py | Free live trends & topic discovery (Google Trends US, Google News RSS, YT/Web autocomplete) |
 | tools/restore_creds.py | Saves and restores YouTube/Facebook/Buffer tokens from private Drive root (ai-videos-secrets.json) |
 | tools/manifest.py | Rebuilds MANIFEST.md (which project files are copied or pending) |
 
