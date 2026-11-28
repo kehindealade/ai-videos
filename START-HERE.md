@@ -7,9 +7,9 @@ This repo is the full export of Kenny's Claude project "AI Videos and YouTube" (
 Two channels, every video drawn and scored entirely in code (Python, pycairo, numpy, ffmpeg). No stock footage, no AI video models, no sampled music.
 
 1. Money Map (YouTube @moneymaphq01, plus a Money Map Facebook Page). Finance explainers: "how X makes money", "why is X so expensive", "myth vs math". Global audience, US dollars, US-first topics. Tagline "Follow the money." Narrated.
-2. Small Win Films (YouTube @smallwinfilms001, plus a Small Win Films Facebook Page). Short animated story films about everyday adult life, no narrator, original code-made score, short on-screen lines. Tagline "Small stories. Small wins." Plus music-only relatable Reels (series "It's Not Just Me") and "Numbers that say everything" Reels.
+2. Small Win Films (YouTube @smallwinfilms001, Small Win Films Facebook Page, TikTok @smallwinfilms). Short animated story films about everyday adult life, no narrator, original code-made score, short on-screen lines. Tagline "Small stories. Small wins." Plus music-only relatable Reels (series "It's Not Just Me") and "Numbers that say everything" Reels.
 
-Platforms: YouTube long, YouTube Shorts, Facebook Reels. Each platform gets its own video. No TikTok for now.
+Platforms: YouTube long, YouTube Shorts, Facebook Reels, TikTok (Small Win Films via Buffer). YouTube uses tools/yt_upload.py; Facebook Reels and TikTok use tools/buffer_reels.py.
 
 ## Who you work for
 

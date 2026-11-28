@@ -48,9 +48,11 @@ General pattern: pycairo draws each frame, frames are piped to ffmpeg, audio is 
 | claude/yt-stats/thumbcheck.py | Thumbnail and cover safe-zone check: python3 thumbcheck.py thumb.png |
 | tools/qa.py | Mandatory QA gate: resolution, fps, loudness, true peak, border bars, phone-size sheets |
 | tools/yt_upload.py | YouTube Data API v3 resumable uploader, thumbnail, .srt captions and scheduler (reuses claude/yt-stats/client.json) |
-| tools/fb_reels.py | Meta Graph API v21.0 Facebook Page Reels uploader, scheduler, cover and comment tool |
+| tools/fb_reels.py | Legacy Meta Graph API v21.0 Facebook Page Reels uploader (prefer tools/buffer_reels.py to avoid unpublished-app reach throttling) |
+| tools/buffer_reels.py | Buffer GraphQL API scheduler for Facebook Reels and TikTok |
 | tools/fb_stats.py | Meta Graph API v21.0 Facebook Page and Reels analytics reporter + permanent Page token exchanger |
-| tools/restore_creds.py | Saves and restores YouTube/Facebook tokens from private Drive root (ai-videos-secrets.json) |
+| tools/tiktok_stats.py | Buffer GraphQL API TikTok analytics reporter (saves CSVs to claude/yt-stats/out/tiktok/) |
+| tools/restore_creds.py | Saves and restores YouTube/Facebook/Buffer tokens from private Drive root (ai-videos-secrets.json) |
 | tools/manifest.py | Rebuilds MANIFEST.md (which project files are copied or pending) |
 
 Free YouTube autocomplete without sign-in: curl "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&q=<phrase>"
