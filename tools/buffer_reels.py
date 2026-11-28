@@ -79,11 +79,15 @@ def cmd_schedule(args):
 
     video_obj = {"url": args.video_url}
     if args.thumb_url:
-        video_obj["thumbnail"] = args.thumb_url
+        video_obj["thumbnailUrl"] = args.thumb_url
 
-    fb_meta = {"type": "reel"}
-    if first_comment:
-        fb_meta["firstComment"] = first_comment
+    if ch["service"] == "tiktok":
+        meta = {"tiktok": {"title": (args.title or text)[:90], "isAiGenerated": False}}
+    else:
+        fb_meta = {"type": "reel"}
+        if first_comment:
+            fb_meta["firstComment"] = first_comment
+        meta = {"facebook": fb_meta}
 
     inp = {
         "channelId": ch["id"],
@@ -92,7 +96,7 @@ def cmd_schedule(args):
         "schedulingType": "automatic",
         "mode": "customScheduled" if args.publish_at else "addToQueue",
         "needsApproval": False,
-        "metadata": {"facebook": fb_meta},
+        "metadata": meta,
     }
     if args.publish_at:
         inp["dueAt"] = to_utc_iso(args.publish_at)
@@ -113,18 +117,19 @@ def cmd_schedule(args):
 
 
 def main():
-    p = argparse.ArgumentParser(description="Buffer GraphQL API Facebook Reels scheduler")
+    p = argparse.ArgumentParser(description="Buffer GraphQL API Reels & TikTok scheduler")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     sub.add_parser("channels", help="List connected Buffer channels")
 
-    pq = sub.add_parser("queue", help="List scheduled posts for a Page label (moneymap or smallwin)")
-    pq.add_argument("label", choices=["moneymap", "smallwin"])
+    pq = sub.add_parser("queue", help="List scheduled posts for a channel label")
+    pq.add_argument("label", choices=["moneymap", "smallwin", "smallwin_tiktok"])
 
-    ps = sub.add_parser("schedule", help="Schedule a Facebook Reel via Buffer")
-    ps.add_argument("label", choices=["moneymap", "smallwin"])
+    ps = sub.add_parser("schedule", help="Schedule a Facebook Reel or TikTok via Buffer")
+    ps.add_argument("label", choices=["moneymap", "smallwin", "smallwin_tiktok"])
     ps.add_argument("--video-url", required=True, help="Public HTTPS URL of the .mp4 file")
     ps.add_argument("--thumb-url", help="Optional public HTTPS URL of cover image")
+    ps.add_argument("--title", help="Optional TikTok title")
     ps.add_argument("--caption")
     ps.add_argument("--caption-file")
     ps.add_argument("--first-comment")
