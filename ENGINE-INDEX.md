@@ -39,6 +39,11 @@ General pattern: pycairo draws each frame, frames are piped to ffmpeg, audio is 
 | money-map-chalk-engine | Reel "Your $16 meal" (chalkboard) | reel.py |
 | money-map-statement-engine | Long "How Banks Make Money" + 2 Shorts | stmt.py engine (python3 stmt.py info|stills|render banks|short_gap|short_coffee), banks.py script data, short_gap.py, short_coffee.py, thumb.py, cover_gap.py (writes to /home/claude/yts/, change the path). Kokoro is read from models/ next to stmt.py: ln -s /root/kokoro claude/money-map-statement-engine/models |
 | money-map-paper-engine | Betting long + 2 Shorts (held, unposted) | engine.py info / stills / render long|short1|short2 out.mp4; content.py. Reads Kokoro from models/ next to engine.py, so symlink: ln -s /root/kokoro claude/money-map-paper-engine/models |
+| small-win-lastday-engine | FB Reel & TikTok "11 Years. Badge Denied." (Numbers ep 4) | python3 claude/small-win-lastday-engine/lastday_reel.py |
+| small-win-phonecheck-engine | FB Reel & TikTok "POV: You Pretend to Check Your Phone" (It's Not Just Me ep 4) | python3 claude/small-win-phonecheck-engine/phonecheck_reel.py |
+| small-win-pricecheck-engine | FB Reel & TikTok "Put Back After Checking the Price" (It's Not Just Me ep 5) | python3 claude/small-win-pricecheck-engine/pricecheck_reel.py |
+| money-map-flight-engine | FB Reel "Why a $99 Flight Costs $187 at Checkout" | python3 claude/money-map-flight-engine/flight_reel.py |
+| money-map-cancel-engine | FB Reel "Why Canceling a $12 Subscription Takes 9 Clicks" | python3 claude/money-map-cancel-engine/cancel_reel.py |
 
 ## Tools
 

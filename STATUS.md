@@ -28,7 +28,11 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
 - Held, unposted: betting set (long and two Shorts, Paper look), duplicate meal Reel (Kenny was told to delete it)
 
 ## Open build work (claude/build-plan-2026-11-24.md)
-- Conversation 8: Small Win Films "Numbers that say everything" eps 2 to 4. Ep 2 ("First paycheck") fixed and PASSED claude/qa-gate.md on 26 Nov 2026 (-16.6 LUFS, -1.9 dBTP, all 9 manual checks yes; waiting for Kenny's go to upload the fixed render to Drive AI videos/Renders; planned Tue 15 Dec 23:00 Small Win FB). Eps 3 (gym card, Thu 31 Dec 15:00) and 4 (last day, Tue 5 Jan 23:00) scripted, waiting for Kenny's go.
+- Conversation 8: Small Win Films "Numbers that say everything" eps 2 to 4. Ep 2 ("First paycheck") fixed and PASSED claude/qa-gate.md on 26 Nov 2026. Ep 4 ("11 Years. Badge Denied.") built, QA-passed, uploaded to Drive, and scheduled via Buffer for Tue 8 Dec 21:00 WAT (TikTok) and Thu 10 Dec 15:00 WAT (FB Reels). Ep 3 ("The Gym Card") stays scripted for Thu 31 Dec 15:00 WAT.
+- 1 Dec 2026 drought-clearing batch (5 Reels built, QA-passed, uploaded to Drive, and scheduled via Buffer):
+  - Small Win FB Reels: Sun 6 Dec 16:00 ("Pretend to Check Your Phone"), Tue 8 Dec 23:00 ("Put Back After Checking the Price"), Thu 10 Dec 15:00 ("11 Years. Badge Denied.").
+  - Small Win TikTok: Sun 6 Dec 15:00 ("Pretend to Check Your Phone"), Mon 7 Dec 19:00 ("Put Back After Checking the Price"), Tue 8 Dec 21:00 ("11 Years. Badge Denied.").
+  - Money Map FB Reels: Sun 6 Dec 16:00 ("Why a $99 Flight Costs $187 at Checkout"), Tue 8 Dec 23:00 ("Why Canceling a $12 Subscription Takes 9 Clicks").
 - Conversation 9: IN PROGRESS (28 Nov 2026). Email Short (iX1l6Yxhjes, Tue 1 Dec 01:00) and Bus Stop Bench Short (7CFb-2RVV2c, Fri 4 Dec 22:00) built, QA-passed, uploaded to Drive and scheduled via API. Moving out Short optional.
 - Conversation 5 (optional): "How Mortgage Rates Work" long plus one Short. Not started.
 - "Why is it so expensive?" ep 3 cars (promised on the RAM end card), Lego last.
