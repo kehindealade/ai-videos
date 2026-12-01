@@ -32,6 +32,7 @@ Uploading
 
 After going public
 9. In Studio's content list, confirm the monetization icon is green or request a review if yellow.
+9b. First comment routine (added 1 Dec 2026): as soon as a video goes public (and on opportunistic checks via `python3 tools/yt_upload.py comment-audit` during any session), post a natural 1-line engagement question as the first comment using `python3 tools/yt_upload.py comment <label> <video_id> "<question>"` (using the question from the video's upload pack).
 10. Once a video has data (48 hours or later), note the viewer countries and the Shorts RPM in the channel's log (film-log.md or money-map-style-log.md), so we can see over time whether this routine changes anything.
 
 ## Every upload pack carries these steps

@@ -235,8 +235,76 @@ def upload_video(args):
             print(f"captions_warn=HTTP {e.code}: {e.read().decode('utf-8', 'replace')}")
 
 
+def post_comment(label, video_id, text):
+    tok = access_token(label)
+    body = json.dumps({
+        "snippet": {
+            "videoId": video_id,
+            "topLevelComment": {"snippet": {"textOriginal": text}},
+        }
+    }).encode("utf-8")
+    req = urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+        data=body,
+        headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req) as resp:
+            d = json.load(resp)
+        print(f"comment_posted label={label} video_id={video_id} comment_id={d['id']}")
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"HTTP {e.code}: {e.read().decode('utf-8', 'replace')}")
+
+
+def comment_audit(labels):
+    for lbl in labels:
+        tok_path = os.path.join(TOKENS, f"{lbl}_upload.json")
+        if not os.path.exists(tok_path):
+            continue
+        tok = access_token(lbl)
+        req = urllib.request.Request(
+            "https://www.googleapis.com/youtube/v3/channels?part=contentDetails,snippet&mine=true",
+            headers={"Authorization": "Bearer " + tok},
+        )
+        with urllib.request.urlopen(req) as r:
+            ch = json.load(r)["items"][0]
+        up_pl = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+        req2 = urllib.request.Request(
+            "https://www.googleapis.com/youtube/v3/playlistItems?" + urllib.parse.urlencode(
+                {"part": "contentDetails", "playlistId": up_pl, "maxResults": 25}
+            ),
+            headers={"Authorization": "Bearer " + tok},
+        )
+        with urllib.request.urlopen(req2) as r:
+            ids = [it["contentDetails"]["videoId"] for it in json.load(r).get("items", [])]
+        if not ids:
+            continue
+        req3 = urllib.request.Request(
+            "https://www.googleapis.com/youtube/v3/videos?" + urllib.parse.urlencode(
+                {"part": "snippet,status,statistics", "id": ",".join(ids)}
+            ),
+            headers={"Authorization": "Bearer " + tok},
+        )
+        with urllib.request.urlopen(req3) as r:
+            vids = json.load(r).get("items", [])
+        missing = []
+        for v in vids:
+            if v["status"].get("privacyStatus") != "public":
+                continue
+            cnt = int(v["statistics"].get("commentCount") or 0)
+            if cnt == 0:
+                missing.append((v["id"], v["snippet"]["title"]))
+        print(f"=== comment-audit {lbl} ({ch['snippet']['title']}) ===")
+        if not missing:
+            print("  all public videos have at least 1 comment")
+        else:
+            for vid, title in missing:
+                print(f"  MISSING_COMMENT | {vid} | {title}")
+
+
 def main():
-    p = argparse.ArgumentParser(description="YouTube Data API v3 uploader and scheduler")
+    p = argparse.ArgumentParser(description="YouTube Data API v3 uploader, scheduler and comment tool")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("auth-url")
     ex = sub.add_parser("exchange")
@@ -255,6 +323,12 @@ def main():
     up.add_argument("--thumb")
     up.add_argument("--srt")
     up.add_argument("--lang", default="en-US")
+    cm = sub.add_parser("comment", help="Post a top-level first comment on a public video")
+    cm.add_argument("label")
+    cm.add_argument("video_id")
+    cm.add_argument("text")
+    ca = sub.add_parser("comment-audit", help="List public videos with 0 comments")
+    ca.add_argument("labels", nargs="*", default=["moneymap", "smallwin"])
     args = p.parse_args()
     if args.cmd == "auth-url":
         auth_url()
@@ -262,6 +336,10 @@ def main():
         exchange(args.label, args.pasted)
     elif args.cmd == "upload":
         upload_video(args)
+    elif args.cmd == "comment":
+        post_comment(args.label, args.video_id, args.text)
+    elif args.cmd == "comment-audit":
+        comment_audit(args.labels)
 
 
 if __name__ == "__main__":
