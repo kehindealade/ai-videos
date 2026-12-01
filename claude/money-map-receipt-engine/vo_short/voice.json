@@ -1,0 +1,82 @@
+{
+  "mode": "short",
+  "engine": "chatterbox_turbo",
+  "blend": "af_aoede+bf_isabella",
+  "weight_a": 0.55,
+  "ref_speed": 0.98,
+  "total_dur": 54.945,
+  "timings": [
+    {
+      "idx": 0,
+      "scene": "s_hook",
+      "mood": "surprised",
+      "start": 0.25,
+      "end": 5.661,
+      "dur": 5.411,
+      "gap": 0.26,
+      "wav": "/home/antigravity/kehindealade/ai-videos/claude/money-map-receipt-engine/vo_short/00.wav",
+      "spoken": "Zero accidents. Same car. So why did your car insurance jump five hundred seventy-six dollars?",
+      "caption": "Zero accidents. Same car. Why did your bill jump $576?"
+    },
+    {
+      "idx": 1,
+      "scene": "s_split",
+      "mood": "curious",
+      "start": 5.921,
+      "end": 16.23,
+      "dur": 10.309,
+      "gap": 0.28,
+      "wav": "/home/antigravity/kehindealade/ai-videos/claude/money-map-receipt-engine/vo_short/01.wav",
+      "spoken": "Audit a two thousand three hundred fifty-seven dollar US policy. Sixty-one cents of every dollar pays claims... thirty-one cents pays overhead... and eight cents is straight profit.",
+      "caption": "$2,357 bill: 61c claims | 31c overhead | 8c profit."
+    },
+    {
+      "idx": 2,
+      "scene": "s_sensors",
+      "mood": "serious",
+      "start": 16.51,
+      "end": 25.047,
+      "dur": 8.537,
+      "gap": 0.28,
+      "wav": "/home/antigravity/kehindealade/ai-videos/claude/money-map-receipt-engine/vo_short/02.wav",
+      "spoken": "First, average new cars hit fifty thousand dollars, packed with bumper radar and windshield cameras. A tiny dent now costs two grand to recalibrate.",
+      "caption": "$50K cars + bumper sensors turn tiny dents into $2K jobs."
+    },
+    {
+      "idx": 3,
+      "scene": "s_credit",
+      "mood": "surprised",
+      "start": 25.327,
+      "end": 35.604,
+      "dur": 10.277,
+      "gap": 0.3,
+      "wav": "/home/antigravity/kehindealade/ai-videos/claude/money-map-receipt-engine/vo_short/03.wav",
+      "spoken": "Second, the hidden line: clean drivers with poor credit pay three thousand nine hundred forty-four dollars... one thousand five hundred eighty-seven dollars more than good credit, with zero crashes.",
+      "caption": "Hidden penalty: poor credit adds +$1,587/yr with 0 crashes."
+    },
+    {
+      "idx": 4,
+      "scene": "s_profit",
+      "mood": "serious",
+      "start": 35.904,
+      "end": 44.507,
+      "dur": 8.603,
+      "gap": 0.3,
+      "wav": "/home/antigravity/kehindealade/ai-videos/claude/money-map-receipt-engine/vo_short/04.wav",
+      "spoken": "Meanwhile, US insurers just posted forty-five point seven billion in personal profit, plus investment float pushing net income to one hundred forty-eight billion.",
+      "caption": "Insurers posted $45.7B profit + $148B total net income."
+    },
+    {
+      "idx": 5,
+      "scene": "s_close",
+      "mood": "warm",
+      "start": 44.807,
+      "end": 53.545,
+      "dur": 8.738,
+      "gap": 0.4,
+      "wav": "/home/antigravity/kehindealade/ai-videos/claude/money-map-receipt-engine/vo_short/05.wav",
+      "spoken": "Same driver, different insurer, quotes differ by over two thousand dollars. Full bill audit linked below. Follow for the one hundred twenty dollar hotel bill next.",
+      "caption": "Full $2,357 audit below. Next: $120 -> $189 hotel bill."
+    }
+  ]
+}

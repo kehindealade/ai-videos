@@ -1,0 +1,71 @@
+PINNED COMMENTS & FIRST-COMMENT QUESTIONS (1 DEC 2026)
+Purpose: Fix zero likes on Small Win Longs and low comment/sub conversion across both channels.
+Paste and pin each 1-line question on its live video in YouTube Studio.
+
+=== SMALL WIN FILMS (@smallwinfilms001) ===
+
+1. When You Rewrite One Email Six Times (iX1l6Yxhjes)
+   URL: https://studio.youtube.com/video/iX1l6Yxhjes/comments
+   Comment: Be honest: how many times have you deleted a two-sentence email before hitting send?
+
+2. Two Cups Every Morning | Short Film About Loss (EEBA9t7TRa4)
+   URL: https://studio.youtube.com/video/EEBA9t7TRa4/comments
+   Comment: What small daily habit reminds you of someone you miss? (Full 3-minute film linked above.)
+
+3. He Posted a Photo. She Wrote Him a Whole Page. (x2TpiyZqXsE)
+   URL: https://studio.youtube.com/video/x2TpiyZqXsE/comments
+   Comment: Have you ever typed a whole paragraph and deleted it before sending? (Full film linked above.)
+
+4. What Did He Do After His Day Was Ruined at 8 AM (PnKYrnttDb0)
+   URL: https://studio.youtube.com/video/PnKYrnttDb0/comments
+   Comment: What actually resets your mood after a terrible morning? (Full film linked above.)
+
+5. Nothing Could Fix His Bad Day | Animated Short Film (c-nXIXzdTTo)
+   URL: https://studio.youtube.com/video/c-nXIXzdTTo/comments
+   Comment: Which part of his day felt the most relatable to you?
+
+6. Why Does He Still Make Two Cups of Tea | Short Film (XWSeKhpOvuI)
+   URL: https://studio.youtube.com/video/XWSeKhpOvuI/comments
+   Comment: Did you catch what changed on day 90?
+
+7. 31 Texts She Never Sent | Short Film About Heartbreak (_tfBiK2TYwE)
+   URL: https://studio.youtube.com/video/_tfBiK2TYwE/comments
+   Comment: Do you think she made the right call not sending the 31st text?
+
+=== MONEY MAP (@moneymaphq01) ===
+
+1. Why Overdraft Fees Hit Broke People Hardest (4ekyPhqCl08)
+   URL: https://studio.youtube.com/video/4ekyPhqCl08/comments
+   Comment: What is the smallest purchase that ever triggered a $35 overdraft fee for you?
+
+2. Why Is Printer Ink So Expensive? (hc5F_cigUsc)
+   URL: https://studio.youtube.com/video/hc5F_cigUsc/comments
+   Comment: Have you ever bought a whole new printer just because the ink cost more?
+
+3. Are Black Friday Deals Real? (yMUOzoyd44U)
+   URL: https://studio.youtube.com/video/yMUOzoyd44U/comments
+   Comment: Did you spot any fake "50% off" markups this Black Friday?
+
+4. Why Bitcoin "Lost" $1 Trillion (5WP5DL2VPW4)
+   URL: https://studio.youtube.com/video/5WP5DL2VPW4/comments
+   Comment: Did you think the $1 trillion actually went into someone's bank account?
+
+5. How Banks Make Money From Your Savings (8jR4VSKJW10)
+   URL: https://studio.youtube.com/video/8jR4VSKJW10/comments
+   Comment: How much interest did your savings account actually pay you last month?
+
+6. Your Bank Pays You $3.80 but Charges $210 (158u0rxvwuc)
+   URL: https://studio.youtube.com/video/158u0rxvwuc/comments
+   Comment: What APY is your bank paying on your checking or savings right now?
+
+7. Why Is Bitcoin Crashing? Where Did $1 Trillion Go? (cpkgsLCPb0o)
+   URL: https://studio.youtube.com/video/cpkgsLCPb0o/comments
+   Comment: Which part of the $1 trillion drop surprised you most: leverage, ETF outflows, or how market cap works?
+
+=== RELATED VIDEO CHECKLIST (YouTube Studio -> Shorts -> Related Video) ===
+- Small Win EEBA9t7TRa4 (Two Cups Short) -> verify linked to XWSeKhpOvuI (Two Cups Long)
+- Small Win x2TpiyZqXsE (Heartbreak Short) -> verify linked to _tfBiK2TYwE (31 Texts Long)
+- Small Win PnKYrnttDb0 (Bad Day Short) -> verify linked to c-nXIXzdTTo (Bad Day Long)
+- Money Map 4ekyPhqCl08 ($39 Coffee Short) -> verify linked to 8jR4VSKJW10 (Banks Long)
+- Money Map 158u0rxvwuc ($3.80 vs $210 Short) -> verify linked to 8jR4VSKJW10 (Banks Long)
+- Money Map 5WP5DL2VPW4 (Bitcoin $1T Short) -> verify linked to cpkgsLCPb0o (Bitcoin Long)

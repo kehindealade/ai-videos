@@ -33,6 +33,11 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
   - Small Win FB Reels: Sun 6 Dec 16:00 ("Pretend to Check Your Phone"), Tue 8 Dec 23:00 ("Put Back After Checking the Price"), Thu 10 Dec 15:00 ("11 Years. Badge Denied.").
   - Small Win TikTok: Sun 6 Dec 15:00 ("Pretend to Check Your Phone"), Mon 7 Dec 19:00 ("Put Back After Checking the Price"), Tue 8 Dec 21:00 ("11 Years. Badge Denied.").
   - Money Map FB Reels: Sun 6 Dec 16:00 ("Why a $99 Flight Costs $187 at Checkout"), Tue 8 Dec 23:00 ("Why Canceling a $12 Subscription Takes 9 Clicks").
+- 1 Dec 2026 Money Map "The Real Receipt" Ep 1 (Car Insurance) + cross-channel fixes:
+  - Posted 10 missing first-comment engagement questions via YouTube API on live Small Win Films (4 videos) and Money Map (6 videos); saved checklist in claude/pinned-comments-2026-12-01.txt; updated claude/analytics-lessons.md with Review 2 (1 Dec 2026) rules.
+  - Money Map YT Long "Why Is Car Insurance So Expensive? (The $2,357 Bill Breakdown)" (`HtkO5L4ULl4`, 4m53s, QA-passed, uploaded to Drive `1oCufD3P4fM4cKT4HQ2msCyDeAjkkTcwc`, scheduled Wed 9 Dec 21:00 WAT / 3:00 PM ET with thumbnail and .srt).
+  - Money Map YT Short "Why Your Car Insurance Jumped $576 (Zero Accidents)" (`hI20vrXEkVs`, 55s, Chatterbox Turbo, QA-passed, uploaded to Drive `1oCufD3P4fM4cKT4HQ2msCyDeAjkkTcwc`, scheduled Fri 11 Dec 22:00 WAT / 4:00 PM ET with cover and .srt; link Related Video -> `HtkO5L4ULl4`).
+  - Money Map FB Reel spoken-hook test (`6b0f063c9c02625c884f72fa`, 33s, Chatterbox Turbo opening hook + 104 BPM groove, QA-passed, uploaded to Drive `1OzDPvFHiJgD-gy0Bhfu83oPCC0ZVbvpj`, scheduled via Buffer Sun 13 Dec 16:00 WAT / 10:00 AM ET).
 - Conversation 9: IN PROGRESS (28 Nov 2026). Email Short (iX1l6Yxhjes, Tue 1 Dec 01:00) and Bus Stop Bench Short (7CFb-2RVV2c, Fri 4 Dec 22:00) built, QA-passed, uploaded to Drive and scheduled via API. Moving out Short optional.
 - Conversation 5 (optional): "How Mortgage Rates Work" long plus one Short. Not started.
 - "Why is it so expensive?" ep 3 cars (promised on the RAM end card), Lego last.

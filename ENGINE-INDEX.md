@@ -26,6 +26,7 @@ General pattern: pycairo draws each frame, frames are piped to ffmpeg, audio is 
 
 | Engine | What it made | Entry and command |
 |---|---|---|
+| money-map-receipt-engine | "The Real Receipt" Ep 1 Car Insurance Long + YT Short + Spoken-Hook FB Reel | python3 rc_tts.py short reel long; python3 rc_short.py; python3 rc_reel.py; python3 rc_long.py |
 | money-map-ram-engine | Short "Why Is RAM So Expensive?" (circuit board) | rm_tts.py; ram.py stills / cover / render out.mp4 / srt |
 | money-map-reels-engine | Reels: 2027 tax brackets, rent, pay later hangover | tax.py, rent.py, pay.py: stills / cover / render out.mp4 (common.py synth) |
 | money-map-city-engine | Long "How Credit Card Rewards Work" + 2 Shorts | tts.py cc_content vo; cc_mix.py; cc_engine.py render cc_content vo p0.mp4 0 2 (and 1 2); s3.py, s4.py Shorts; cb_tts.py Chatterbox. Needs ss_common.py, vcommon.py and tts.py from money-map-sheet-engine |

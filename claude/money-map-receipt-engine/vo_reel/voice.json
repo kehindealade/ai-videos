@@ -1,0 +1,22 @@
+{
+  "mode": "reel",
+  "engine": "chatterbox_turbo",
+  "blend": "am_eric+bm_lewis",
+  "weight_a": 0.38,
+  "ref_speed": 0.97,
+  "total_dur": 7.984,
+  "timings": [
+    {
+      "idx": 0,
+      "scene": "r_hook",
+      "mood": "surprised",
+      "start": 0.15,
+      "end": 6.734,
+      "dur": 6.584,
+      "gap": 0.25,
+      "wav": "/home/antigravity/kehindealade/ai-videos/claude/money-map-receipt-engine/vo_reel/00.wav",
+      "spoken": "You pay two thousand three hundred fifty-seven dollars for car insurance. Here is where every single dollar goes.",
+      "caption": "You pay $2,357 for car insurance. Where does it go?"
+    }
+  ]
+}
