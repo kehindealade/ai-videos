@@ -99,4 +99,8 @@ aliases: [blueprint, blueprints, video kit, Stickman-Wall-Shorts, geography zip,
   - Pulled live stats across Money Map YT/FB, Small Win YT/FB/TikTok and delivered 6-page PDF report. Buffer migration on 29 Nov cured the FB Meta API reach cap (Small Win 221 plays = 13x, Money Map 90 plays = 6x). Money Map YT is 100% US thresholded views with 52s Search avg watch.
   - Applied cross-channel fixes (SecondZero untouched): updated claude/analytics-lessons.md (rules 10 to 14), posted 10 missing first-comment engagement questions via YouTube API on live Small Win (4) and Money Map (6) videos, saved claude/pinned-comments-2026-12-01.txt.
   - Launched Money Map Option 1 ("The Real Receipt" / Bill Autopsy, claude/money-map-receipt-engine/, style log entry 16) with Car Insurance Ep 1: YT Long (`HtkO5L4ULl4`, Wed 9 Dec 21:00 WAT), YT Short (`hI20vrXEkVs`, Fri 11 Dec 22:00 WAT, Chatterbox Turbo), and Spoken-Hook FB Reel (`6b0f063c9c02625c884f72fa`, Sun 13 Dec 16:00 WAT via Buffer, Chatterbox Turbo 3.5s hook + 104 BPM groove). All 3 passed claude/qa-gate.md and uploaded to Drive.
+- [stated] 2 Dec 2026 (Small Win Films Long + Short mix Rule 18 + Film 7 build):
+  - Locked Rule 18 (1 Small Win Long every 4 to 5 days, Thu 21:00 WAT & Sun 16:00 WAT, never a Shorts-only gap).
+  - Built, QA-passed, uploaded to Drive (`1iY8Z2F8oHLa0Wirqx2N6xqYBrJxHfKjR`), logged, and scheduled Film 7 "The Last $40 Before Friday" (claude/small-win-last40-engine/, Graphic-Novel Newsprint & Night-Teal look, plucked marimba + upright bass score): Long (`8iflsucpfHU`, Thu 3 Dec 21:00 WAT) + companion Short (`0xM3Dn49UmM`, Sat 5 Dec 17:00 WAT; link Related Video -> `8iflsucpfHU`).
+
 

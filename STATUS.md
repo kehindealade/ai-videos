@@ -39,8 +39,9 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
   - Money Map YT Short "Why Your Car Insurance Jumped $576 (Zero Accidents)" (`hI20vrXEkVs`, 55s, Chatterbox Turbo, QA-passed, uploaded to Drive `1oCufD3P4fM4cKT4HQ2msCyDeAjkkTcwc`, scheduled Fri 11 Dec 22:00 WAT / 4:00 PM ET with cover and .srt; link Related Video -> `HtkO5L4ULl4`).
   - Money Map FB Reel spoken-hook test (`6b0f063c9c02625c884f72fa`, 33s, Chatterbox Turbo opening hook + 104 BPM groove, QA-passed, uploaded to Drive `1OzDPvFHiJgD-gy0Bhfu83oPCC0ZVbvpj`, scheduled via Buffer Sun 13 Dec 16:00 WAT / 10:00 AM ET).
 - 2 Dec 2026 Small Win Films Long + Short mix plan (Rule 18, 1 Long every 3 to 4 days, Thu 21:00 WAT & Sun 16:00 WAT):
-  - Thu 3 Dec 21:00 WAT (3:00 PM ET): NEW Long A "The Last $40 Before Friday" (script sent for Kenny's go)
+  - Thu 3 Dec 21:00 WAT (3:00 PM ET): Long A "The Last $40 Before Friday | Animated Short Film" (`8iflsucpfHU`, 3:00, QA-passed, uploaded to Drive `1iY8Z2F8oHLa0Wirqx2N6xqYBrJxHfKjR`, scheduled via API with thumbnail)
   - Fri 4 Dec 22:00 WAT: Bus Stop Bench Short (`7CFb-2RVV2c`, already scheduled)
+  - Sat 5 Dec 17:00 WAT (11:00 AM ET): Short A "$40 Left. 4 Days to Payday." (`0xM3Dn49UmM`, 0:31, QA-passed, uploaded to Drive `1iY8Z2F8oHLa0Wirqx2N6xqYBrJxHfKjR`, scheduled via API with cover; link Related Video -> `8iflsucpfHU`)
   - Sun 6 Dec 16:00 WAT: Long "She Never Knocked" (`ArNDjYgSFME`, already scheduled)
   - Tue 8 Dec 01:00 WAT: She Never Knocked Short (`03QiAzUZifc`, already scheduled)
   - Thu 10 Dec 21:00 WAT: NEW Long B "He Kept the Receipt for Four Years" (planned)
