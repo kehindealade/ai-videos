@@ -29,3 +29,5 @@ For a new series, a new engine or anything Kenny will post soon, start a fresh c
 - Text that leaves the safe zone only during a slide or zoom transition.
 - End cards and covers with coloured bands that read as borders.
 - Running totals that do not add up on screen.
+- Weak or slow 0.0 to 1.5s opening (automatic QA FAIL per workflow.md Hard Rule): any frame 0 with a $0 flash, fade-in from blank, static background, missing 4 to 6 word tension text, opening silence, or missing 3 to 5s visual pattern interrupt must be fixed and re-rendered before upload.
+

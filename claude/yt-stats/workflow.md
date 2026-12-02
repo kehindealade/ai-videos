@@ -15,25 +15,30 @@ Set up 17 Nov 2026. Tool: `claude/yt-stats/yt.py` (Python standard library only,
 9. Upload checklist (added 21 Nov 2026): every YouTube upload (long video and each Short, both channels) follows `claude/upload-checklist.md`: file renamed to the primary keyword, clean first 8 seconds, no trending or licensed music in Shorts, desktop upload as Unlisted, language English (United States), not made for kids, wait for green Copyright and Ad suitability checks, then Scheduled at the posting-timetable slot. Every upload pack ends with an "UPLOAD STEPS" block filled in for that video. ASK FIRST (Kenny, 21 Nov 2026): the free steps are applied without asking, but before applying anything that would change a video's content (music, the opening 8 seconds, length), push a post past its timetable slot, conflict with another rule in this file, or that Claude judges major and unadvisable, ask Kenny one short question saying what would change and why it is unadvisable, and wait; in an unattended run keep the video as planned and put the question in the upload pack. The checklist's pay claims are mostly unproven, so never state them as fact in a pack or reply. The same doc has optional narration audio polish (quiet room-tone bed, uneven pacing), OK'd 22 Nov 2026 as long as it adds no generation runs or re-renders.
 10. Voices (added 22 Nov 2026, engine default changed 24 Nov 2026): every new video, Short, Reel or film hook that has a voice follows `claude/voice-rules.md`. Chatterbox Turbo is the default engine for all narration, long videos included (Kenny found Kokoro alone too robotic, 24 Nov 2026); Kokoro is used only to build Chatterbox's reference clip or as the fallback if Chatterbox fails. Every voice is one never used before on either channel: the reference comes from an unused Kokoro voice picked at random, or a blend of two voices (all good single voices are used up as of 24 Nov 2026), a different voice for each Short and each platform cut of the same video, and random, normal human expression in the delivery (random base speed, small per-line speed offsets, varied gaps, a mood tag per line, light natural fillers, no typed laughs or sounds). All of it is done in the single voice generation, with no extra generation runs or re-renders, and no re-voicing of videos already made. Log each video's voice in the channel's log and update the used list in the voice doc. Read the voice doc before writing any narrated script, since the script is shaped for it.
 
-## Hook rules (every video, every channel)
+## HARD RULE: Catchy 1.3-second hook (every video, every channel; upgraded 1 Dec 2026)
 
-A hook here means: within the first 3 seconds the viewer sees something specific and real that makes them ask a question, and the video starts answering it. It does not mean clickbait, shouting or a promise the video does not keep.
+Research basis (2025-2026): Meta's Attention Study (12M Reels impressions) shows viewers decide whether to swipe in 1.3 seconds and never return if frame 0 fails to lock attention. Reels/Shorts with 60% to 70%+ 3-second hold rates get 5x to 10x more reach; on-screen text lifts retention +25% to +70%, faces in the first 3 seconds lift retention +35%, and creators who draft and compare multiple hook options average +34% higher retention. On YouTube long-form, dropping below 40% retention or losing half the audience in the first 15 to 30 seconds kills recommendation regardless of CTR.
 
-All videos:
-- Decide the thumbnail moment first. The video opens on that same moment (same picture, same number or word), so the click and the first second match.
-- Second 0 is already moving, with a clear sound on frame 1. No logo, no "welcome back", no fade in from a blank colour, no slow scene-setting.
-- The first line (spoken or on screen) states the problem, the tension or the surprising number in 8 words or fewer.
-- In the first 30 seconds the picture changes every 3 to 5 seconds (every 2 to 3 seconds for story films, per claude/analytics-lessons.md). No idea is repeated in back-to-back beats in the first minute.
-- Pay the hook off: the question raised in second 3 is answered by the end, and the title promises only what the video delivers.
-- Before rendering, draw the first 15 seconds as a strip of stills (one per second) and check every rule above.
+A catchy hook means: between 0.0 and 1.5 seconds, all three layers hit together with something specific, surprising, or emotionally real that opens an immediate curiosity loop, and the video starts paying it off right away. Never clickbait, never misleading, never a promise the video breaks.
 
-Story films (Small Win Films): cold open on the thumbnail moment for at most 5 seconds, then one plain card ("Six months earlier.") and the story in order; first shot is a close-up with the face at least a third of the frame height; the meter starts big in the centre, then shrinks to its corner. Quiet films still hook: a specific, strange-but-real detail ("I still make two cups.") rather than drama. Full details: lesson 13 in `claude/film-log.md` and the opening rules in `claude/story-films-blueprint.md`.
+Mandatory rules for EVERY video (Long, Short, Facebook Reel, TikTok):
+- Draft 3 candidate hooks FIRST before writing the rest of the script; pick the sharpest, most concrete one and name it at the top of the script.
+- 3-Layer Synced Opening (0.0 to 1.5 seconds):
+  1. Visual layer (frame 0): already in motion with the peak conflict, shocking number, or human emotion visible on frame 0 (matching the thumbnail/cover). Zero fade-in from black, zero logo intro, zero "welcome back", zero $0 count-up on frame 0.
+  2. Text layer (frame 0): 4 to 6 giant high-contrast words (>=56 px on 1080x1920 inside safe band y 300 to 1340) that state the tension or open question instantly for muted scrollers.
+  3. Audio layer (0.0 to 1.5s): zero opening silence. An immediate sound hit (thump, chime, printer click, music drop) plus a punchy spoken hook (or sharp sonic/emotional cue on silent story films) that lands the curiosity promise by 1.5 seconds.
+- Micro pattern interrupt at 3 to 5 seconds: execute a clear visual shift (new prop, zoom, stamp slam, angle cut, counter reveal) between seconds 3 and 5 so viewers who stopped at 1.3s stay past 10s.
+- Fast early pace: in the first 30 seconds, the visual beat changes every 2 to 3 seconds (story films) or 3 to 5 seconds (Money Map). No repeated static slides.
+- Long-form 0:00 to 0:15 cold open: confirm the thumbnail promise in seconds 0 to 5, lock in the open question by 0:10, and preview the payoff by 0:15 so viewers cross 0:30 (target 60% to 65%+ retention at 0:30).
+- Short-form targets (Shorts, FB Reels, TikTok): target 65% to 75%+ 3-second hold rate, 50% to 70%+ average view percentage (Shorts/TikTok), and 8s+ average watch time on Facebook Reels. End with a tight callback/loop or 2-second next-episode cliffhanger.
+- Pay the hook off: the question opened in second 1 is answered cleanly by the end.
+- QA gate enforcement: failing the 0.0 to 1.5s catchy hook check on 1_opening_15s_phone.png is an automatic QA fail — fix and re-render before uploading.
 
-Explainers (Money Map): open with one of conflict, a shocking number, an unexpected outcome or the biggest question (logged as "Hook" in `claude/money-map-style-log.md`; never the same hook type twice in a row).
+Channel specifics:
+- Story films (Small Win Films): cold open on the thumbnail emotional peak for 3 to 5 seconds (close-up face >= 1/3 frame height or high-tension object like a flashing red badge / unsent text) with a 4 to 6 word tension line on frame 0, then straight into the story. For Facebook Reels, test a 3-second spoken Chatterbox hook on frame 0 so audio + text + motion lock scrollers past 3 seconds. Full details: lesson 13 in `claude/film-log.md` and `claude/story-films-blueprint.md`.
+- Explainers (Money Map): rotate hook archetypes (bill shock, conflict, shocking number, unexpected outcome, myth vs math, paradox — logged as "Hook" in `claude/money-map-style-log.md`, never the same hook type twice in a row). Start on the concrete personal US dollar number or bill tension immediately on frame 0.
+- Hook audit after posting: check 3-second hold / avg watch (FB/TikTok) and 0:15 / 0:30 retention (YT `report`) after 48 hours; log what held and what dropped in `claude/analytics-lessons.md`.
 
-Shorts: the hook is the first 1 to 2 seconds and must work with the sound off (big on-screen text or an obvious action); the last line loops back to or answers the first.
-
-Hook check after posting: the retention curve in `report` shows how many stayed past second 15 and second 30. If most leave in the first 15 seconds, the next video changes its hook type.
 
 ## Thumbnail rules (every thumbnail, every channel; added 18 Nov 2026)
 
