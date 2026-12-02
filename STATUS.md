@@ -38,6 +38,19 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
   - Money Map YT Long "Why Is Car Insurance So Expensive? (The $2,357 Bill Breakdown)" (`HtkO5L4ULl4`, 4m53s, QA-passed, uploaded to Drive `1oCufD3P4fM4cKT4HQ2msCyDeAjkkTcwc`, scheduled Wed 9 Dec 21:00 WAT / 3:00 PM ET with thumbnail and .srt).
   - Money Map YT Short "Why Your Car Insurance Jumped $576 (Zero Accidents)" (`hI20vrXEkVs`, 55s, Chatterbox Turbo, QA-passed, uploaded to Drive `1oCufD3P4fM4cKT4HQ2msCyDeAjkkTcwc`, scheduled Fri 11 Dec 22:00 WAT / 4:00 PM ET with cover and .srt; link Related Video -> `HtkO5L4ULl4`).
   - Money Map FB Reel spoken-hook test (`6b0f063c9c02625c884f72fa`, 33s, Chatterbox Turbo opening hook + 104 BPM groove, QA-passed, uploaded to Drive `1OzDPvFHiJgD-gy0Bhfu83oPCC0ZVbvpj`, scheduled via Buffer Sun 13 Dec 16:00 WAT / 10:00 AM ET).
+- 2 Dec 2026 Small Win Films Long + Short mix plan (Rule 18, 1 Long every 3 to 4 days, Thu 21:00 WAT & Sun 16:00 WAT):
+  - Thu 3 Dec 21:00 WAT (3:00 PM ET): NEW Long A "The Last $40 Before Friday" (script sent for Kenny's go)
+  - Fri 4 Dec 22:00 WAT: Bus Stop Bench Short (`7CFb-2RVV2c`, already scheduled)
+  - Sun 6 Dec 16:00 WAT: Long "She Never Knocked" (`ArNDjYgSFME`, already scheduled)
+  - Tue 8 Dec 01:00 WAT: She Never Knocked Short (`03QiAzUZifc`, already scheduled)
+  - Thu 10 Dec 21:00 WAT: NEW Long B "He Kept the Receipt for Four Years" (planned)
+  - Fri 11 Dec 22:00 WAT: NEW Short B (companion to Long B)
+  - Sun 13 Dec 16:00 WAT: Long "Every Sunday at 6, She Called" (`0AeHk21YU70`, already scheduled)
+  - Tue 15 Dec 01:00 WAT: Every Sunday at 6 Short (`pX2_fmfqrac`, already scheduled)
+  - Thu 17 Dec 21:00 WAT: NEW Long C "The Apartment With One Chair" (planned)
+  - Fri 18 Dec 22:00 WAT: NEW Short C (companion to Long C)
+  - Sun 20 Dec 16:00 WAT: NEW Long D "Nobody Clapped When He Clocked Out" (planned)
+  - Tue 22 Dec 01:00 WAT: NEW Short D (companion to Long D)
 - Conversation 9: IN PROGRESS (28 Nov 2026). Email Short (iX1l6Yxhjes, Tue 1 Dec 01:00) and Bus Stop Bench Short (7CFb-2RVV2c, Fri 4 Dec 22:00) built, QA-passed, uploaded to Drive and scheduled via API. Moving out Short optional.
 - Conversation 5 (optional): "How Mortgage Rates Work" long plus one Short. Not started.
 - "Why is it so expensive?" ep 3 cars (promised on the RAM end card), Lego last.
