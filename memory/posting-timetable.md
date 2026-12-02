@@ -42,3 +42,5 @@ aliases: [posting schedule, best time to post, timetable, posting calendar]
     - SE Asia / Philippines (UTC+8, Lagos +7 h): YT Shorts / FB Reels 19:00-21:00 local (12:00-14:00 WAT).
     - Australia East (UTC+10/+11): YT/FB evening 19:00-21:00 local (09:00-11:00 WAT).
 - [stated] 26 Nov 2026: channel freshness / drought priority when scheduling: always check each channel and Page's last live post date and upcoming queue first; if a channel or Page has gone several days without a new post, priority is to get a new post out ASAP in the next best slot and target timezone instead of leaving a multi-day gap; also audit already-scheduled posts when optimising slots (asking Kenny before moving posts unless he explicitly asks to optimise the queue)
+- [stated] 2 Dec 2026: Small Win Films Long-film cadence: never leave a 7 to 10 day gap between Long films or let the queue become Shorts-only. Schedule at least 1 Small Win Long film every 4 to 5 days (target slots: Sun 16:00 WAT and Thu 21:00 WAT), with Shorts and Reels filling the days in between.
+
