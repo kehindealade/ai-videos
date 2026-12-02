@@ -58,6 +58,8 @@ aliases: []
 - [stated] 1 Dec 2026: adding a 1-line engagement question as the first comment on every live YouTube video is now a mandatory routine every time; also randomly/opportunistically check whenever prompted by Kenny (even for unrelated tasks) via `python3 tools/yt_upload.py comment-audit` and post a fitting first-comment question on any newly live video with 0 comments.
 - [stated] 1 Dec 2026 (HARD RULE): every video across all platforms (YT Long, YT Shorts, FB Reels, TikTok) must open with a catchy 3-layer synced hook in the first 0.0 to 1.5 seconds (frame-0 motion + conflict/result, 4 to 6 giant words on screen for muted scrollers, zero opening silence + immediate sound/spoken hook, plus a 3 to 5s visual pattern interrupt); draft 3 candidate hooks before writing any script and enforce in claude/qa-gate.md.
 - [stated] 2 Dec 2026: Small Win Films must always be a mix of Long story films and Shorts/Reels, never a Shorts-only stretch or a 7 to 10 day gap between Longs. Keep at least 1 Long story film going out every 4 to 5 days (e.g. Sun 16:00 WAT and Thu 21:00 WAT) with Shorts/Reels in between.
+- [stated] 2 Dec 2026: approved token-efficient agent harness (Rule 19): use two-gate deterministic `tools/ship_video.py` (`--check` then manual visual QA then `--ship --qa-verified` for Drive + YouTube + Google Calendar in one JSON step), hard 2-round retry cap on repeating QA failures, scoped `flash`/`flash_lite` subagents for mechanical multi-video batch steps (never creative scripts/designs/visual QA), and skip Swarm or unnecessary parallel fan-out.
+
 
 
 

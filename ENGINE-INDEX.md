@@ -57,6 +57,7 @@ General pattern: pycairo draws each frame, frames are piped to ffmpeg, audio is 
 | claude/yt-stats/yt.py | Free YouTube research: suggest, outliers, trending, scan, seo, report (needs a fresh sign-in; see workflow.md Setup) |
 | claude/yt-stats/thumbcheck.py | Thumbnail and cover safe-zone check: python3 thumbcheck.py thumb.png |
 | tools/qa.py | Mandatory QA gate: resolution, fps, loudness, true peak, border bars, phone-size sheets |
+| tools/ship_video.py | Two-gate deterministic shipping harness (--check runs QA; --ship --qa-verified runs Drive upload + YouTube schedule + Google Calendar sync) |
 | tools/yt_upload.py | YouTube Data API v3 resumable uploader, thumbnail, .srt captions and scheduler (reuses claude/yt-stats/client.json) |
 | tools/fb_reels.py | Legacy Meta Graph API v21.0 Facebook Page Reels uploader (prefer tools/buffer_reels.py to avoid unpublished-app reach throttling) |
 | tools/buffer_reels.py | Buffer GraphQL API scheduler for Facebook Reels and TikTok |
