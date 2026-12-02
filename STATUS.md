@@ -64,6 +64,6 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
 - vidIQ credits 0 until 17 Dec 2026.
 - Claude could not listen to any score or voice; Kenny should listen once to each.
 
-## Calendar (synced by Antigravity, 26 Nov 2026)
-- All 25 upcoming scheduled YouTube and Facebook posts (26 Nov to 20 Dec 2026) are synced to Google Calendar (aladekekhindee@gmail.com, Africa/Lagos) with Studio links and first-comment reminders.
-- Live status across all 4 accounts verified directly via YouTube and Meta APIs on 26 Nov 2026.
+## Calendar (synced by Antigravity, 2 Dec 2026)
+- All 42 upcoming scheduled YouTube, Facebook, and TikTok posts (2 Dec to 22 Dec 2026, including the 1 Dec Buffer batch, Money Map Car Insurance set, and Small Win Films 7 to 10 Long + Short mix sets) are synced to Google Calendar (aladekekhindee@gmail.com, Africa/Lagos) with Studio links, Drive links, Related Video reminders, and first-comment reminders.
+- Live status across all 4 accounts verified directly via YouTube and Meta APIs.
