@@ -10,7 +10,10 @@ General pattern: pycairo draws each frame, frames are piped to ffmpeg, audio is 
 
 | Engine | What it made | Entry and command |
 |---|---|---|
-| small-win-last40-engine | Film "The Last $40 Before Friday" 3:00 Long + 0:31 Short (Graphic-Novel Newsprint & Night-Teal) | python3 l40_film.py; python3 l40_short.py |
+| small-win-nightshift-engine | Film 10 "Nobody Clapped When He Clocked Out" 3:00 Long + 0:31 Short (Night-Shift Warehouse Blueprint) | python3 ns_film.py; python3 ns_short.py |
+| small-win-onechair-engine | Film 9 "The Apartment With One Chair" 3:00 Long + 0:31 Short (Sunlit Architectural Studio Floor-Plan) | python3 oc_film.py; python3 oc_short.py |
+| small-win-receipt4y-engine | Film 8 "He Kept the Receipt for Four Years" 3:00 Long + 0:31 Short (Midnight Diner Neon & Faded Receipt) | python3 r4y_film.py; python3 r4y_short.py |
+| small-win-last40-engine | Film 7 "The Last $40 Before Friday" 3:00 Long + 0:31 Short (Graphic-Novel Newsprint & Night-Teal) | python3 l40_film.py; python3 l40_short.py |
 | small-win-paycheck-engine | Reel "First paycheck" (Numbers that say everything ep 2) | paycheck_reel.py stills / cover / render out.mp4; pc_audio.py |
 | sunday-call-engine | Film "Every Sunday at 6, She Called" 3:00 + Short | film.py render 0 90 p1.mp4 and 90 180 p2.mp4; sd_tts.py; sd_audio.py; short.py render out.mp4; thumbs.py |
 | small-win-night-engine | Reel "Everybody goes out except me" (It's Not Just Me ep 3) | night_reel.py render silent.mp4 / cover / stills; ni_audio.py |

@@ -102,5 +102,10 @@ aliases: [blueprint, blueprints, video kit, Stickman-Wall-Shorts, geography zip,
 - [stated] 2 Dec 2026 (Small Win Films Long + Short mix Rule 18 + Film 7 build):
   - Locked Rule 18 (1 Small Win Long every 4 to 5 days, Thu 21:00 WAT & Sun 16:00 WAT, never a Shorts-only gap).
   - Built, QA-passed, uploaded to Drive (`1iY8Z2F8oHLa0Wirqx2N6xqYBrJxHfKjR`), logged, and scheduled Film 7 "The Last $40 Before Friday" (claude/small-win-last40-engine/, Graphic-Novel Newsprint & Night-Teal look, plucked marimba + upright bass score): Long (`8iflsucpfHU`, Thu 3 Dec 21:00 WAT) + companion Short (`0xM3Dn49UmM`, Sat 5 Dec 17:00 WAT; link Related Video -> `8iflsucpfHU`).
+  - Built, QA-passed, uploaded to Drive, logged, and scheduled remaining December Small Win Long + Short mix sets:
+    - Film 8 "He Kept the Receipt for Four Years" (claude/small-win-receipt4y-engine/, Midnight Diner Neon & Faded Receipt look, Drive `1TlBDOFYeSyXnQ3fFHmAcjbOksCNSKd4F`): Long (`GCMZm-njD6c`, Thu 10 Dec 21:00 WAT) + Short (`4TUmpTY09fw`, Fri 11 Dec 22:00 WAT; link Related Video -> `GCMZm-njD6c`).
+    - Film 9 "The Apartment With One Chair" (claude/small-win-onechair-engine/, Sunlit Architectural Studio Floor-Plan look, Drive `1x7F7Z4mKt-A8KLUTPL_qkfjyeYdMIEe2`): Long (`1OJ6FioneT4`, Thu 17 Dec 21:00 WAT) + Short (`LpUtAl8O3ZM`, Fri 18 Dec 22:00 WAT; link Related Video -> `1OJ6FioneT4`).
+    - Film 10 "Nobody Clapped When He Clocked Out" (claude/small-win-nightshift-engine/, Night-Shift Warehouse Blueprint look, Drive `1iPsw9KQkzbyjIIaPtYhDzggo2oYT9MM0`): Long (`_WEUPcMxgBc`, Sun 20 Dec 16:00 WAT) + Short (`Bg1RfPzy6rY`, Tue 22 Dec 01:00 WAT; link Related Video -> `_WEUPcMxgBc`).
+
 
 
