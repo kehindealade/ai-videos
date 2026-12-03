@@ -41,6 +41,7 @@ SAMPLE_JOB = {
     "publish_at_wat": "2026-12-24T21:00:00+01:00",
     "calendar_summary": "SmallWinFilms | YouTube Long | Post: Example Title",
     "related_video_id": "",
+    "seo_keyword": "",
     "skip_youtube": False,
 }
 
@@ -96,10 +97,36 @@ def run_qa(job):
     lines = [l for l in (out + "\n" + err).splitlines() if l.strip()]
     summary = [
         l for l in lines
-        if l.startswith(("PASS", "FAIL", "INFO", "sheets in"))
+        if l.startswith(("PASS", "WARN", "FAIL", "INFO", "sheets in"))
     ]
     failed = [l for l in summary if l.startswith("FAIL")]
     return rc == 0 and not failed, summary, failed
+
+
+def run_seo(job):
+    kw = job.get("seo_keyword", "").strip()
+    if not kw:
+        return None
+    plat_raw = job.get("platform", "YouTube").lower()
+    plat = "tiktok" if "tiktok" in plat_raw else ("facebook" if "facebook" in plat_raw else "youtube")
+    cmd = [
+        sys.executable, "tools/seo_studio.py", "grade",
+        "--platform", plat,
+        "--keyword", kw,
+        "--title", job.get("title", ""),
+        "--desc", job.get("description", ""),
+        "--tags", job.get("tags", ""),
+        "--json",
+    ]
+    if job.get("srt_path") and os.path.exists(job["srt_path"]):
+        cmd += ["--srt", job["srt_path"]]
+    if "long" in job.get("format", "").lower():
+        cmd.append("--long")
+    rc, out, _ = run_cmd(cmd)
+    try:
+        return json.loads(out)
+    except Exception:
+        return None
 
 
 def add_minutes_iso(iso_str, minutes=30):
@@ -110,7 +137,7 @@ def add_minutes_iso(iso_str, minutes=30):
 def main():
     ap = argparse.ArgumentParser(description="Two-gate QA + deterministic video shipping harness.")
     ap.add_argument("--template", action="store_true", help="Print a sample job JSON template.")
-    ap.add_argument("--check", metavar="JOB_JSON", help="Gate 1: run tools/qa.py and print compact PASS/FAIL summary.")
+    ap.add_argument("--check", metavar="JOB_JSON", help="Gate 1: run tools/qa.py (and seo_studio if seo_keyword set) and print compact summary.")
     ap.add_argument("--ship", metavar="JOB_JSON", help="Gate 2: upload to Drive, schedule on YouTube, sync Google Calendar.")
     ap.add_argument("--qa-verified", action="store_true", help="Confirm manual visual QA sheets were inspected and passed.")
     ap.add_argument("--skip-qa-rerun", action="store_true", help="Skip re-running tools/qa.py inside --ship.")
@@ -125,7 +152,11 @@ def main():
         with open(args.check) as f:
             job = json.load(f)
         ok, summary, failed = run_qa(job)
-        print(json.dumps({"qa_passed": ok, "summary": summary, "failed": failed}, indent=2))
+        payload = {"qa_passed": ok, "summary": summary, "failed": failed}
+        seo_res = run_seo(job)
+        if seo_res is not None:
+            payload["seo"] = seo_res
+        print(json.dumps(payload, indent=2))
         return 0 if ok else 1
 
     if args.ship:
