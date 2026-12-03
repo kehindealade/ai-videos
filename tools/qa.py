@@ -103,6 +103,20 @@ def sheet(images, cols, out):
     s.save(out)
 
 
+def opening_audio_db(path):
+    r = run([
+        "ffmpeg", "-hide_banner", "-nostats", "-t", "0.5", "-i", path,
+        "-af", "astats=metadata=0:reset=0", "-f", "null", "-"
+    ])
+    m = re.findall(r"RMS level dB:\s*([-\d\.inf]+)", r.stderr)
+    if not m:
+        return None
+    val = m[-1]
+    if "inf" in val:
+        return -99.0
+    return float(val)
+
+
 def main():
     if len(sys.argv) < 2:
         print("usage: python3 tools/qa.py video.mp4 [cover.png]")
@@ -127,7 +141,8 @@ def main():
     ph = int(pw * h / w)
     phone = [ruler(f.resize((pw, ph), Image.LANCZOS), vertical) for f in frames]
     sheet(phone[:15], 5, os.path.join(out, "1_opening_15s_phone.png"))
-    sheet(phone[15:], 5, os.path.join(out, "2_rest_phone.png"))
+    if phone[15:]:
+        sheet(phone[15:], 5, os.path.join(out, "2_rest_phone.png"))
     if vertical:
         sheet([overlay(p) for p in phone], 6, os.path.join(out, "3_safe_zone.png"))
 
@@ -138,7 +153,20 @@ def main():
     want = (1080, 1920) if vertical else (1920, 1080)
     add("PASS" if (w, h) == want else "FAIL", f"resolution {w}x{h} (want {want[0]}x{want[1]})")
     add("PASS" if abs(fps - 30) < 0.5 else "WARN", f"fps {fps:.2f}")
-    add("INFO", f"duration {dur:.1f} s")
+    if vertical and dur > 28.0:
+        add("WARN", f"duration {dur:.1f} s (target 18-26 s for standalone vertical Reels/Shorts to maximize completion)")
+    else:
+        add("INFO", f"duration {dur:.1f} s")
+
+    # Frame-0 black/blank check and 0.0-1.0s motion check (Rule 17)
+    f0 = np.asarray(frames[0], dtype=np.float32)
+    f0_lum = float(f0.mean())
+    add("PASS" if f0_lum >= 12.0 else "FAIL", f"frame 0 luminance {f0_lum:.1f} (no black fade-in; want >= 12)")
+    if len(frames) >= 2:
+        f1 = np.asarray(frames[1], dtype=np.float32)
+        diff01 = float(np.abs(f1 - f0).mean())
+        add("PASS" if diff01 >= 1.5 else "FAIL", f"0.0-1.0s visual motion delta {diff01:.2f} (no frozen opening frame; want >= 1.5)")
+
     if not has_audio:
         add("FAIL", "no audio stream")
     else:
@@ -148,6 +176,9 @@ def main():
         else:
             add("PASS" if -17.5 <= i <= -14.5 else "FAIL", f"loudness {i:.1f} LUFS (want about -16)")
             add("PASS" if tp <= -1.0 else "FAIL", f"true peak {tp:.1f} dBTP (want below -1)")
+        open_db = opening_audio_db(path)
+        if open_db is not None:
+            add("PASS" if open_db >= -45.0 else "FAIL", f"0.0-0.5s opening audio RMS {open_db:.1f} dBFS (zero opening silence; want >= -45)")
 
     edge_hits = {}
     for t, f in zip(times, frames):
@@ -174,8 +205,8 @@ def main():
 MANUAL CHECKS (open every sheet in {out} and answer each line yes or no with the time; any no is a fix):
 1. Text size: the magenta bar on the right of each phone frame is the {MIN_TEXT_PX} px minimum. Is every word and number on screen at least that tall? List each piece of text that is smaller and its time.
 2. Safe zone: is all essential text outside the red areas on 3_safe_zone.png, including during transitions?
-3. Frame 1: does it move, pose a question or tension in 8 words or fewer, and match the cover?
-4. Pace: does the picture change every 2 to 3 s (story films) or 3 to 5 s (Money Map) in the first 30 s?
+3. 1.3s 3-layer hook: does frame 0 open with immediate motion + conflict, 4 to 6 giant words (>=56 px) stating the tension, and immediate audio hit (no blank/fade-in)?
+4. Pace: does the picture visibly change every 1.5 to 2 s (vertical Shorts/Reels) or 2 to 4 s (Longs) in the first 30 s, with mobile-sized close-ups?
 5. Drawing errors: any floating limbs or feet, stray lines or shapes, overlapping objects, clipped text, wrong numbers or sums?
 6. Full bleed: does the picture reach every edge in every frame, end card included (no bars, frames or inset windows)?
 7. End card: does it name the next episode or ask the follow question, in text at least {MIN_TEXT_PX} px?

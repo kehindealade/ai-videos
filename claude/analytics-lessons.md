@@ -39,3 +39,16 @@ Rules added from 1 Dec 2026 review:
 13. Conversion and series continuity (all channels): every video ends with a 2-second cliffhanger teasing the next episode plus a follow/subscribe cue, and every live upload gets a 1-line pinned comment question to drive comments, likes, and return views.
 14. Money Map US-first format: prioritize personal US bill autopsies ("The Real Receipt" format, everyday US costs like car insurance, hidden fees, printer ink) over broad macro explainers, and always pair breakout Shorts with a companion Long linked via Related Video.
 
+## Review 3: 3 Dec 2026 (live FB + TikTok pull; YT OAuth 7-day token expired)
+
+Key numbers (3 Dec 2026):
+- Money Map FB: 792 media views, 83 follows. Printer ink 132 plays (4.3s avg), 2027 tax brackets 91 plays (4.3s avg). Highest retention remains Black Friday (12.3s) and Bitcoin (8.5s).
+- Small Win FB: 1,032 media views, 1 follow. 3 Alarms 222 plays (1.8s avg), Group chat 9 plays (2.1s avg). Highest retention remains Bad Day (5.9s) and First Paycheck (5.6s).
+- Small Win TikTok (6 posts): Rewrite Email 6 Times 82 views / 6 reactions (7.32% eng, 4.3s avg), Group Chat 81 views (2.47% eng, 3.4s avg), Two Cups 57 views (7.02% eng, 4.9s avg), First Paycheck 52 views (7.69% eng, 5.9s avg), 0 shares/comments so far.
+
+Rules added from 3 Dec 2026 review:
+15. Tight standalone verticals (18 to 26 s): cut standalone Shorts, Facebook Reels and TikToks from 38-45s down to 18-26s with a visual change every 1.5 to 2.0s and zero static holds so completion/AVP can clear 80% to 100% and break out of the 200-view testing pool.
+16. Spoken-hook default on vertical feeds: test a 1.5 to 3.0s Chatterbox Turbo spoken hook + sharp frame-0 SFX hit on Facebook Reels and TikTok (plus Money Map Shorts) to beat the 2 to 4s music-only swipe ceiling; run explicit head-to-head controls against music+SFX only when measuring.
+17. Short 4 to 7 day iteration batches: stop building 20 days ahead blindly while channels are under 100 followers. Build 3 to 4 videos (4 to 7 days of runway), pull full YT/FB/TikTok stats, double down on what holds past 10s, and cut what gets swiped at 2s.
+
+

@@ -24,3 +24,12 @@ New layout, overlays, counter style, hook voice and wording, end card and cover 
 ## 4. Where text goes (Kenny, 22 Nov 2026)
 
 The Thanksgiving Reel's card and cover sat at the top and were hard to read. Every headline, caption, number and price stays inside y 300 to 1340 and x 90 to 990 on 1080x1920; main captions at y 1100 to 1300; covers' question block at y 384 to 900; never essential text in the top 270 px, bottom 400 px or right 70 px. Fonts at least 48 px, at most 32 characters a line, 2 lines, contrast at least 4.5:1, box behind busy areas. Full rules, numbers and sources: claude/readability-and-retention-rules.md. Overlay check before delivery.
+
+## 5. Tight 18 to 26 s pacing, spoken hooks and close-ups (3 Dec 2026)
+
+From the 3 Dec 2026 stats review (Facebook Reels averaging 2 to 4 s watch time, TikTok 3 to 6 s, YouTube Shorts 40% to 48% AVP):
+- Target length for standalone Shorts, Facebook Reels and TikToks: 18 to 26 seconds (max 28 s). Payoff/twist lands by 0:18 to 0:22 so completion clears 80% to 100%.
+- Frame-0 audio: default to a sharp 1.5 to 3.0 s Chatterbox Turbo spoken hook + visceral real-world SFX hit (card decline beep, alarm, receipt rip, notification ping) on Facebook Reels, TikTok and Money Map Shorts, unless running an explicit head-to-head music+SFX control test.
+- Visual cut rate: a visible change (scene cut, counter jump, close-up reaction, hand grab, zoom punch) every 1.5 to 2.0 seconds with zero static holds. Keep faces and focal objects 30% to 40% larger for phone screens.
+- Topic filter: instant personal wallet pain for Money Map; instant send-to-a-friend recognition for Small Win vertical Shorts/Reels/TikToks (save slower bittersweet arcs for 3-minute YouTube Longs).
+
