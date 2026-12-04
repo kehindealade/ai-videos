@@ -52,6 +52,10 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
   - Fri 18 Dec 22:00 WAT (4:00 PM ET): Short C "Day 1. One chair. $62 left." (`LpUtAl8O3ZM`, 0:31, QA-passed, uploaded to Drive `1x7F7Z4mKt-A8KLUTPL_qkfjyeYdMIEe2`, scheduled via API with cover; link Related Video -> `1OJ6FioneT4`)
   - Sun 20 Dec 16:00 WAT (10:00 AM ET): Long D "Nobody Clapped When He Clocked Out | Animated Short Film" (`_WEUPcMxgBc`, 3:00, QA-passed, uploaded to Drive `1iPsw9KQkzbyjIIaPtYhDzggo2oYT9MM0`, scheduled via API with thumbnail)
   - Tue 22 Dec 01:00 WAT (Mon 7:00 PM ET): Short D "2:14 AM. Nobody clapped. Until Monday." (`Bg1RfPzy6rY`, 0:31, QA-passed, uploaded to Drive `1iPsw9KQkzbyjIIaPtYhDzggo2oYT9MM0`, scheduled via API with cover; link Related Video -> `_WEUPcMxgBc`)
+- 3 Dec 2026 Small Win Films 22s tight-vertical A/B test batch (Rule 20, QA-passed, 100/100 SEO captions, uploaded to Drive, scheduled via Buffer, synced to Google Calendar):
+  - Ep 6 "Checking Your Bank App With One Eye Closed" (22s, Chatterbox Turbo spoken hook + SFX, Drive `1C-oY6PTtInz__4j-zSFl5LiWmMzEY_Hx`): TikTok Wed 9 Dec 22:00 WAT (`6b120275714919c4a84ce8c6`), FB Reel Sun 13 Dec 16:00 WAT.
+  - Ep 7 "Let Me Check My Schedule" (22s, Chatterbox Turbo spoken hook + SFX, Drive `1mPOmkKt6m0lEcVG2QUclXn8aVgpbDB17`): TikTok Thu 10 Dec 19:00 WAT (`6b12027a87adb08dd0a7348f`), FB Reel Tue 15 Dec 23:00 WAT.
+  - Ep 8 "Phone at 1% For 45 Minutes" (22s, music + loud SFX control, no voice, Drive `1EOam2wnuLU0jyX7gKjhJ9SJpUPw4Y2r1`): TikTok Fri 11 Dec 22:00 WAT (`6b12027e87adb08dd0a73654`), FB Reel Thu 17 Dec 15:00 WAT.
 - Conversation 9: IN PROGRESS (28 Nov 2026). Email Short (iX1l6Yxhjes, Tue 1 Dec 01:00) and Bus Stop Bench Short (7CFb-2RVV2c, Fri 4 Dec 22:00) built, QA-passed, uploaded to Drive and scheduled via API. Moving out Short optional.
 - Conversation 5 (optional): "How Mortgage Rates Work" long plus one Short. Not started.
 - "Why is it so expensive?" ep 3 cars (promised on the RAM end card), Lego last.
@@ -61,9 +65,10 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
 ## Known gaps
 - story-films-engine/film.py imports timeline.py, which was never saved to the Project. ENGINE-INDEX.md gives a stand-in that renders the scenes without whistle notes.
 - Engines that need Chatterbox (for example money-map-ram-engine) only render after setup with WITH_CHATTERBOX=1 and the two float32 patches in that engine's README.
-- vidIQ credits 0 until 17 Dec 2026.
+- vidIQ credits 0 until 17 Dec 2026 (free replacement live in tools/seo_studio.py).
 - Claude could not listen to any score or voice; Kenny should listen once to each.
 
-## Calendar (synced by Antigravity, 2 Dec 2026)
-- All 42 upcoming scheduled YouTube, Facebook, and TikTok posts (2 Dec to 22 Dec 2026, including the 1 Dec Buffer batch, Money Map Car Insurance set, and Small Win Films 7 to 10 Long + Short mix sets) are synced to Google Calendar (aladekekhindee@gmail.com, Africa/Lagos) with Studio links, Drive links, Related Video reminders, and first-comment reminders.
-- Live status across all 4 accounts verified directly via YouTube and Meta APIs.
+## Calendar (synced by Antigravity, 3 Dec 2026)
+- All 48 upcoming scheduled YouTube, Facebook, and TikTok posts (through 22 Dec 2026, including the 3 Dec Small Win 22s A/B vertical batch) are synced to Google Calendar (aladekekhindee@gmail.com, Africa/Lagos) with Studio links, Drive links, Related Video reminders, and first-comment reminders.
+- Live status across all 4 accounts verified directly via YouTube, Meta, and Buffer APIs.
+
