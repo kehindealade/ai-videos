@@ -204,7 +204,7 @@ def draw_couch_stare(c, t):
     c.restore()
 
 
-def draw_frame(c, t):
+def draw_frame(c, t, yt_mode=False):
     # 0.0 - 2.6s: Buzzing phone "Drinks Friday??"
     if t < 2.6:
         draw_planner_bg(c, t)
@@ -298,7 +298,7 @@ def draw_frame(c, t):
         rrect(c, 190, 860, 700, 110, 55)
         c.set_source_rgb(*ORANGE)
         c.fill()
-        txt(c, "FOLLOW FOR EPISODE 8", VW / 2, 933, 52, WHITE, "Poppins", "c")
+        txt(c, "SUBSCRIBE FOR EPISODE 8" if yt_mode else "FOLLOW FOR EPISODE 8", VW / 2, 933, 50 if yt_mode else 52, WHITE, "Poppins", "c")
 
 
 def render_cover(out_png):
@@ -323,19 +323,20 @@ def render_cover(out_png):
     surf.write_to_png(out_png)
 
 
-def render():
-    raw_wav = "/tmp/schedule_raw.wav"
-    raw_mp4 = "/tmp/schedule_raw.mp4"
-    out_mp4 = "/tmp/SmallWinFilms_vertical_check-my-schedule.mp4"
-    out_png = "/tmp/SmallWinFilms_vertical-cover_check-my-schedule.png"
+def render(yt_mode=False):
+    tag = "yt" if yt_mode else "fb"
+    raw_wav = f"/tmp/schedule_{tag}_raw.wav"
+    raw_mp4 = f"/tmp/schedule_{tag}_raw.mp4"
+    out_mp4 = "/tmp/SmallWinFilms_youtube-short_check-my-schedule.mp4" if yt_mode else "/tmp/SmallWinFilms_vertical_check-my-schedule.mp4"
+    out_png = "/tmp/SmallWinFilms_youtube-short-cover_check-my-schedule.png" if yt_mode else "/tmp/SmallWinFilms_vertical-cover_check-my-schedule.png"
 
-    print("[schedule] Building audio + Chatterbox Turbo hook...", flush=True)
-    build_audio(raw_wav)
+    print(f"[schedule:{tag}] Building audio + Chatterbox Turbo hook...", flush=True)
+    build_audio(raw_wav, yt_mode=yt_mode)
 
-    print("[schedule] Rendering cover...", flush=True)
+    print(f"[schedule:{tag}] Rendering cover...", flush=True)
     render_cover(out_png)
 
-    print("[schedule] Rendering frames...", flush=True)
+    print(f"[schedule:{tag}] Rendering frames...", flush=True)
     n_frames = int(round(DUR * FPS))
     proc = subprocess.Popen(
         [
@@ -351,7 +352,7 @@ def render():
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, VW, VH)
     c = cairo.Context(surf)
     for fi in range(n_frames):
-        draw_frame(c, fi / FPS)
+        draw_frame(c, fi / FPS, yt_mode=yt_mode)
         surf.flush()
         proc.stdin.write(surf.get_data())
     proc.stdin.close()
@@ -364,15 +365,15 @@ def render():
             "ffmpeg", "-y", "-loglevel", "error",
             "-i", raw_mp4, "-i", raw_wav,
             "-c:v", "copy",
-            "-af", "alimiter=limit=0.89:level=false,loudnorm=I=-16:TP=-1.5:LRA=7",
+            "-af", "acompressor=threshold=-24dB:ratio=5:attack=5:release=60:makeup=11dB,loudnorm=I=-15:TP=-1.5:LRA=7,alimiter=limit=0.84:level=false",
             "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
             "-shortest", "-movflags", "+faststart",
             out_mp4,
         ],
         check=True,
     )
-    print(f"[schedule] Done: {out_mp4} and {out_png}", flush=True)
+    print(f"[schedule:{tag}] Done: {out_mp4} and {out_png}", flush=True)
 
 
 if __name__ == "__main__":
-    render()
+    render(yt_mode=("--yt" in sys.argv))

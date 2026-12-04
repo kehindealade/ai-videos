@@ -190,7 +190,7 @@ def draw_bank_phone(c, balance_str, bal_col, sub_text="", bricks=None, shake=0.0
     c.restore()
 
 
-def draw_frame(c, t):
+def draw_frame(c, t, yt_mode=False):
     # 0.0 - 2.4s: Hook — squinting through fingers + giant text
     if t < 2.4:
         draw_midnight_bg(c, t, NEON_GRN, 0.22)
@@ -342,7 +342,7 @@ def draw_frame(c, t):
         rrect(c, 190, 860, 700, 110, 55)
         c.set_source_rgb(*NEON_GRN)
         c.fill()
-        txt(c, "FOLLOW FOR EPISODE 7", VW / 2, 933, 52, DARK_CARD, "Anton", "c")
+        txt(c, "SUBSCRIBE FOR EPISODE 7" if yt_mode else "FOLLOW FOR EPISODE 7", VW / 2, 933, 50 if yt_mode else 52, DARK_CARD, "Anton", "c")
 
 
 def render_cover(out_png):
@@ -368,19 +368,20 @@ def render_cover(out_png):
     surf.write_to_png(out_png)
 
 
-def render():
-    raw_wav = "/tmp/bankapp_raw.wav"
-    raw_mp4 = "/tmp/bankapp_raw.mp4"
-    out_mp4 = "/tmp/SmallWinFilms_vertical_checking-bank-app.mp4"
-    out_png = "/tmp/SmallWinFilms_vertical-cover_checking-bank-app.png"
+def render(yt_mode=False):
+    tag = "yt" if yt_mode else "fb"
+    raw_wav = f"/tmp/bankapp_{tag}_raw.wav"
+    raw_mp4 = f"/tmp/bankapp_{tag}_raw.mp4"
+    out_mp4 = "/tmp/SmallWinFilms_youtube-short_checking-bank-app.mp4" if yt_mode else "/tmp/SmallWinFilms_vertical_checking-bank-app.mp4"
+    out_png = "/tmp/SmallWinFilms_youtube-short-cover_checking-bank-app.png" if yt_mode else "/tmp/SmallWinFilms_vertical-cover_checking-bank-app.png"
 
-    print("[bankapp] Building audio + Chatterbox Turbo hook...", flush=True)
-    build_audio(raw_wav)
+    print(f"[bankapp:{tag}] Building audio + Chatterbox Turbo hook...", flush=True)
+    build_audio(raw_wav, yt_mode=yt_mode)
 
-    print("[bankapp] Rendering cover...", flush=True)
+    print(f"[bankapp:{tag}] Rendering cover...", flush=True)
     render_cover(out_png)
 
-    print("[bankapp] Rendering frames...", flush=True)
+    print(f"[bankapp:{tag}] Rendering frames...", flush=True)
     n_frames = int(round(DUR * FPS))
     proc = subprocess.Popen(
         [
@@ -396,7 +397,7 @@ def render():
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, VW, VH)
     c = cairo.Context(surf)
     for fi in range(n_frames):
-        draw_frame(c, fi / FPS)
+        draw_frame(c, fi / FPS, yt_mode=yt_mode)
         surf.flush()
         proc.stdin.write(surf.get_data())
     proc.stdin.close()
@@ -404,21 +405,20 @@ def render():
     if proc.returncode != 0:
         raise RuntimeError("ffmpeg video encode failed")
 
-    # Mux with safe loudness chain (-16 LUFS, TP -1.5 dBTP)
     subprocess.run(
         [
             "ffmpeg", "-y", "-loglevel", "error",
             "-i", raw_mp4, "-i", raw_wav,
             "-c:v", "copy",
-            "-af", "alimiter=limit=0.89:level=false,loudnorm=I=-16:TP=-1.5:LRA=7",
+            "-af", "acompressor=threshold=-24dB:ratio=5:attack=5:release=60:makeup=9dB,loudnorm=I=-15.5:TP=-1.5:LRA=7,alimiter=limit=0.84:level=false",
             "-c:a", "aac", "-b:a", "192k", "-ar", "44100",
             "-shortest", "-movflags", "+faststart",
             out_mp4,
         ],
         check=True,
     )
-    print(f"[bankapp] Done: {out_mp4} and {out_png}", flush=True)
+    print(f"[bankapp:{tag}] Done: {out_mp4} and {out_png}", flush=True)
 
 
 if __name__ == "__main__":
-    render()
+    render(yt_mode=("--yt" in sys.argv))

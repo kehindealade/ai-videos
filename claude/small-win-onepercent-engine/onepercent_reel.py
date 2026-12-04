@@ -106,7 +106,7 @@ def draw_giant_battery(c, t, pct=1, golden=False, dead=False):
     c.restore()
 
 
-def draw_frame(c, t):
+def draw_frame(c, t, yt_mode=False):
     # 0.0 - 2.2s: Giant flashing red 1% battery
     if t < 2.2:
         draw_charcoal_bg(c, t, danger=True)
@@ -250,7 +250,7 @@ def draw_frame(c, t):
         rrect(c, 190, 860, 700, 110, 55)
         c.set_source_rgb(*RED)
         c.fill()
-        txt(c, "FOLLOW FOR EPISODE 9", VW / 2, 933, 52, WHITE, "Anton", "c")
+        txt(c, "SUBSCRIBE FOR EPISODE 9" if yt_mode else "FOLLOW FOR EPISODE 9", VW / 2, 933, 50 if yt_mode else 52, WHITE, "Anton", "c")
 
 
 def render_cover(out_png):
@@ -275,19 +275,20 @@ def render_cover(out_png):
     surf.write_to_png(out_png)
 
 
-def render():
-    raw_wav = "/tmp/onepercent_raw.wav"
-    raw_mp4 = "/tmp/onepercent_raw.mp4"
-    out_mp4 = "/tmp/SmallWinFilms_vertical_phone-at-1-percent.mp4"
-    out_png = "/tmp/SmallWinFilms_vertical-cover_phone-at-1-percent.png"
+def render(yt_mode=False):
+    tag = "yt" if yt_mode else "fb"
+    raw_wav = f"/tmp/onepercent_{tag}_raw.wav"
+    raw_mp4 = f"/tmp/onepercent_{tag}_raw.mp4"
+    out_mp4 = "/tmp/SmallWinFilms_youtube-short_phone-at-1-percent.mp4" if yt_mode else "/tmp/SmallWinFilms_vertical_phone-at-1-percent.mp4"
+    out_png = "/tmp/SmallWinFilms_youtube-short-cover_phone-at-1-percent.png" if yt_mode else "/tmp/SmallWinFilms_vertical-cover_phone-at-1-percent.png"
 
-    print("[onepercent] Building music + SFX audio (control)...", flush=True)
+    print(f"[onepercent:{tag}] Building music + SFX audio (control)...", flush=True)
     build_audio(raw_wav)
 
-    print("[onepercent] Rendering cover...", flush=True)
+    print(f"[onepercent:{tag}] Rendering cover...", flush=True)
     render_cover(out_png)
 
-    print("[onepercent] Rendering frames...", flush=True)
+    print(f"[onepercent:{tag}] Rendering frames...", flush=True)
     n_frames = int(round(DUR * FPS))
     proc = subprocess.Popen(
         [
@@ -303,7 +304,7 @@ def render():
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, VW, VH)
     c = cairo.Context(surf)
     for fi in range(n_frames):
-        draw_frame(c, fi / FPS)
+        draw_frame(c, fi / FPS, yt_mode=yt_mode)
         surf.flush()
         proc.stdin.write(surf.get_data())
     proc.stdin.close()
@@ -323,8 +324,8 @@ def render():
         ],
         check=True,
     )
-    print(f"[onepercent] Done: {out_mp4} and {out_png}", flush=True)
+    print(f"[onepercent:{tag}] Done: {out_mp4} and {out_png}", flush=True)
 
 
 if __name__ == "__main__":
-    render()
+    render(yt_mode=("--yt" in sys.argv))

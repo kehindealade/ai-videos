@@ -41,22 +41,24 @@ def trim_silence(wv, sr):
     return wv[max(0, nz[0] - int(0.02 * sr)): min(len(wv), nz[-1] + int(0.06 * sr))]
 
 
-def gen_spoken_hook(cache_dir):
+def gen_spoken_hook(cache_dir, yt_mode=False):
     os.makedirs(cache_dir, exist_ok=True)
-    hook_wav = os.path.join(cache_dir, "hook_spoken.wav")
+    tag = "yt" if yt_mode else "fb"
+    hook_wav = os.path.join(cache_dir, f"hook_spoken_{tag}.wav")
     if os.path.exists(hook_wav):
         wv, sr = sf.read(hook_wav)
         return wv, sr
 
+    va_name, vb_name, vw = ("am_onyx", "bm_lewis", 0.54) if yt_mode else (VOICE_A, VOICE_B, VOICE_W)
     from kokoro_onnx import Kokoro
     k = Kokoro("/root/kokoro/kokoro-v1.0.onnx", "/root/kokoro/voices-v1.0.bin")
-    va = k.get_voice_style(VOICE_A)
-    vb = k.get_voice_style(VOICE_B)
-    blend = va * VOICE_W + vb * (1.0 - VOICE_W)
+    va = k.get_voice_style(va_name)
+    vb = k.get_voice_style(vb_name)
+    blend = va * vw + vb * (1.0 - vw)
 
     ref_text = "Look, I checked my calendar twice just to be polite, even though every single square has been blank since Tuesday."
     ref_wv, ref_sr = k.create(ref_text, voice=blend, speed=0.99, lang="en-us")
-    ref_path = os.path.join(cache_dir, "ref.wav")
+    ref_path = os.path.join(cache_dir, f"ref_{tag}.wav")
     sf.write(ref_path, ref_wv, ref_sr)
 
     wv = None
@@ -129,7 +131,7 @@ def woodblock(vel=1.0):
     return np.sin(2 * np.pi * 780 * t) * np.exp(-t / 0.014) * vel * 0.20
 
 
-def build_audio(out_wav):
+def build_audio(out_wav, yt_mode=False):
     music = np.zeros(N, dtype=np.float64)
     sfx = np.zeros(N, dtype=np.float64)
 
@@ -170,7 +172,7 @@ def build_audio(out_wav):
     place(sfx, buzz_ping(), 16.0, 0.85)
 
     cache_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "vo_cache")
-    vo_wv, vo_sr = gen_spoken_hook(cache_dir)
+    vo_wv, vo_sr = gen_spoken_hook(cache_dir, yt_mode=yt_mode)
     if vo_sr != SR:
         vo_44 = resample_poly(vo_wv, SR, vo_sr)
     else:
