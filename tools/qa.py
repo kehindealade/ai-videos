@@ -214,7 +214,7 @@ MANUAL CHECKS (open every sheet in {out} and answer each line yes or no with the
 7. End card: does it name the next episode or ask the follow question, in text at least {MIN_TEXT_PX} px?
 8. Cover readability: readable at both 4_cover_phone.png (320px) and 4b_cover_squint_160px.png (160px), question block inside y 384 to 900 on verticals?
 9. Story: would a stranger understand it with the sound off?
-10. HARD GATE — Zero-Spoiler Cliffhanger Thumbnail/Cover (Rule 21): does the thumbnail/cover WITHHOLD the outcome/twist/breakdown (zero plot summary, zero divulging the answer), use <=4 giant words, avoid repeating the title, avoid channel-name clutter, and show a high-tension mid-action moment that creates real anticipation so a viewer HAS to click? (Any 'no' is an AUTOMATIC FAIL.)
+10. HARD GATE — Zero-Spoiler Cliffhanger & Unique Thumbnail/Cover (Rule 21): does the thumbnail/cover WITHHOLD the outcome/twist/breakdown (zero plot summary, zero divulging the answer), use <=4 giant words, avoid repeating the title, avoid channel-name clutter, show a high-tension mid-action moment, AND use a unique composition/layout (varied camera angle, subject side, and text placement—not repeating the previous thumbnail's template)? (Any 'no' is an AUTOMATIC FAIL.)
 """
     with open(os.path.join(out, "report.txt"), "w") as f:
         f.write(report + "\n" + manual)
