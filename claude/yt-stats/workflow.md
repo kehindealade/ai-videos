@@ -159,7 +159,17 @@ Quota: 10,000 units a day per project. A scan costs about 205 units per seed, a 
 - Read retention first (does the hook hold past 15 and 30 seconds), then traffic and search terms (which words found it). Feed the search terms back into the next video's SEO and the next scan's seeds. Log in money-map-style-log.md or film-log.md, and compare against the baseline in claude/analytics-lessons.md (add new lessons there). Also note the viewer countries and Shorts RPM (upload-checklist step 10).
 - When a Test & compare finishes, log the winning thumbnail and what made it different (text, side of the face, colour) in the channel's log, and apply it to the Thumbnail rules if it holds twice.
 
+## Second-zero swipe fix, tight verticals & free SEO gate (added 3 Dec 2026)
+
+Live stats on 1 Dec and 3 Dec 2026 showed the single biggest bottleneck pushing videos back to zero reach is the 0.0 to 2.0 second swipe (Facebook Reels averaging 2 to 4 s watch time, TikTok 3 to 6 s, Small Win YouTube Shorts 15 s on 33-38 s videos = 40% to 48% AVP). Every new video must apply these five fixes:
+
+1. Automated frame-0 QA gate (`tools/qa.py`): automatically FAILS any video with frame-0 luminance < 12 (black fade-in), 0.0-1.0s visual motion delta < 1.5 (frozen opening frame), or 0.0-0.5s opening audio RMS < -45 dBFS (opening silence), and warns if a standalone vertical exceeds 28 seconds.
+2. Tight standalone vertical length (18 to 26 s, max 28 s): cut standalone Shorts, Facebook Reels, and TikToks from 38-45 s down to 18-26 s with a visible cut or visual shift every 1.5 to 2.0 s and phone-first close-ups (faces and objects 30-40% larger) so completion clears 75% to 100%.
+3. Spoken-hook + frame-0 SFX default: open Facebook Reels, TikToks, and Shorts with a crisp 1.5 to 3.5 s Chatterbox Turbo spoken hook + visceral frame-0 sound effect (service bell, card decline, phone buzz, low-battery alert) instead of soft music fade-ins, unless running an explicit head-to-head music+SFX control test.
+4. Free cross-platform SEO gate (`tools/seo_studio.py`, integrated into `tools/ship_video.py --check`): run `python3 tools/seo_studio.py research "<topic>"` before scripting and `python3 tools/seo_studio.py grade --platform youtube|tiktok|facebook ...` on every upload pack before scheduling (target >= 90/100; enforces front-loaded keywords, opening hook < 125 chars on Facebook, zero Meta engagement bait, zero `#fyp`/`#viral` spam on TikTok, chapters on YouTube Longs).
+5. Short 4 to 7 day iteration batches: build 3 to 4 videos at a time, review live stats across YouTube (`yt.py report`), Facebook (`tools/fb_stats.py report`), and TikTok (`tools/tiktok_stats.py report`), double down on what holds past 10 s, and cut what gets swiped at 2 s.
+
 ## Not covered
 
-- Thumbnail click rate, Shorts stayed versus swiped, and all Facebook numbers (3-second views, 1-minute views, follows): Kenny sends YouTube Studio and Facebook screenshots.
-- Search volume numbers and title or thumbnail scores: vidIQ only. When vidIQ has credits, add its keyword research (volume and competition score) for the top picks and use it to confirm the free competition level.
+- Thumbnail click rate and Shorts stayed-versus-swiped %: Kenny sends YouTube Studio screenshots. (Facebook Reels and TikTok metrics are now pulled automatically via `tools/fb_stats.py report` and `tools/tiktok_stats.py report`, and vidIQ-style keyword research + pack grading run free via `tools/seo_studio.py`.)
+
