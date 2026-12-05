@@ -287,3 +287,12 @@ Facebook Reel cut (18 Nov 2026): vertical 1080x1920, 1:27 (`reel.py`, `vo.py`, `
 For Facebook Reels, each film gets a vertical cut of about 1:20 to 1:30 built from the film's own engine with a cut list (newest: `claude/two-cups-engine/reel.py` and `claude/unsent-engine/vert.py`; older: `claude/bad-day-engine/reel.py`): a 6 to 8 second hook with voiceover only at the start (Kokoro, a voice that fits the character and has not been used for a hook before), same words on screen, then the story trimmed to each beat's key moment, then the film's ending re-laid-out for vertical. Plus a 1080x1920 cover and one Facebook/TikTok pack. The vertical layout, overlays, end card and cover must be new for every Reel (see "Never repeat a design").
 
 Since 21 Nov 2026 (analytics lessons): Facebook-only Reels are 40 to 60 seconds, text-led and music-only (series "Numbers that say everything", engine `claude/small-win-numbers-engine/`), with the payoff before 0:45 and an end card that names the series and asks to follow for the next episode.
+
+## TikTok revamp batch, 5 Dec 2026 (4 x 20s, TikTok only, Small Win Films)
+Engine claude/small-win-tt-batch-engine/ (tt_common.py + tt1..tt4). Each video has its own look, music, layout and voice. All QA automatic checks PASS; visual sheets inspected, overlaps fixed in one round (videos 2 and 4) and loudness remuxed.
+- 1 "The Reply You Typed 9 Times": Midnight Plum, hot pink + mint, macro keyboard, draft counter, thumb hover, loop-back to an incoming "hey :)". Voice af_sky+am_michael 0.47 (Chatterbox ref). Cover: macro send key, text lower-left "ALMOST."
+- 2 "Your Last 1 Percent" (new angle: the choice, not the battery dying; Ep 8 was the charger gag): Electric Cobalt + Lemon, three stacked cards, thumb picks. Voice bf_emma+am_eric 0.44. Cover: centered phone, top text "WHICH ONE?"
+- 3 "14 Months of Nothing": Ledger paper + bank green, statement scroll, flipping calendar, stamp. Voice af_nova+bm_george 0.58. Cover: subject left, text right "STILL PAYING?"
+- 4 "You Too": Terracotta diner + teal, flat cartoon adults, cringe meter. Voice am_fenrir+bf_isabella 0.41. Cover: wide low-angle, text bottom "DON'T."
+Hooks: "Nine drafts. Still not sent." / "One percent. Pick one thing." / "Fourteen months. Never opened." / "He said enjoy. I said you too."
+Proposed TikTok slots (not yet scheduled, awaiting Kenny): Mon 7 Dec 18:00, Wed 9 Dec 21:00, Fri 11 Dec 19:00, Sun 13 Dec 18:00 WAT. Drive: Renders/Small Win Films/Facebook-TikTok/TikTok Revamp 5 Dec 2026 (1khS39pKaDLIZnvgJkAqM0-hipbrvnB_s).

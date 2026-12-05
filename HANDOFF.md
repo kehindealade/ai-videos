@@ -18,7 +18,7 @@ No secrets are in this file. Read START-HERE.md and AGENTS.md first, then this.
 - First comments posted on all live videos as of 5 Dec (run `python3 tools/yt_upload.py comment-audit` each session).
 
 ## TikTok revamp (in progress)
-- TikTok paused for new scheduling; 7 posts already in Buffer run to Fri 11 Dec. Kenny has not yet said whether to cancel them.
+- TikTok: the 7 old queued posts were deleted from Buffer on 5 Dec (Kenny said cancel all). TikTok is Small Win Films only.
 - Audit: 950 views over 7 posts, 0 shares, 0 comments, average watch 3.4 to 8s.
 - Proposed 12 titles awaiting Kenny's pick (recommended 1, 3, 7, 12):
   1 group chat reply typed 9 times and never sent

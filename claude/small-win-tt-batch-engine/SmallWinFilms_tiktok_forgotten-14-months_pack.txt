@@ -1,0 +1,20 @@
+SMALL WIN FILMS - UPLOAD PACK (TIKTOK ONLY)
+Title: 14 Months of Nothing
+Length: 20s tight vertical, Chatterbox Turbo spoken hook + SFX + original code-made music
+Spoken hook: "Fourteen months. Never opened."
+Voice: af_nova+bm_george 0.58 (Chatterbox Turbo, Kokoro blend reference) - TikTok AI-generated label: YES (realistic AI voice)
+Proposed slot (Lagos WAT, awaiting Kenny's OK): Fri 11 Dec 2026, 19:00 WAT
+
+=== TIKTOK CAPTION ===
+One forgotten subscription, 14 months of quiet charges. Example numbers only. #relatable #subscriptions #adulting #smallwinfilms
+
+=== FIRST COMMENT (post manually, Buffer free plan has no firstComment) ===
+How many of these are you paying for right now?
+
+=== FILE NAMES ===
+Video: SmallWinFilms_tiktok_forgotten-14-months.mp4
+Cover: SmallWinFilms_tiktok-cover_forgotten-14-months.png
+Pack:  SmallWinFilms_tiktok_forgotten-14-months_pack.txt
+
+=== QA ===
+tools/qa.py automatic checks all PASS (see conversation). Engine: claude/small-win-tt-batch-engine/

@@ -31,7 +31,7 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
 - Conversation 8: Small Win Films "Numbers that say everything" eps 2 to 4. Ep 2 ("First paycheck") fixed and PASSED claude/qa-gate.md on 26 Nov 2026. Ep 4 ("11 Years. Badge Denied.") built, QA-passed, uploaded to Drive, and scheduled via Buffer for Tue 8 Dec 21:00 WAT (TikTok) and Thu 10 Dec 15:00 WAT (FB Reels). Ep 3 ("The Gym Card") stays scripted for Thu 31 Dec 15:00 WAT.
 - 1 Dec 2026 drought-clearing batch (5 Reels built, QA-passed, uploaded to Drive, and scheduled via Buffer):
   - Small Win FB Reels: Sun 6 Dec 16:00 ("Pretend to Check Your Phone"), Tue 8 Dec 23:00 ("Put Back After Checking the Price"), Thu 10 Dec 15:00 ("11 Years. Badge Denied.").
-  - Small Win TikTok: Sun 6 Dec 15:00 ("Pretend to Check Your Phone"), Mon 7 Dec 19:00 ("Put Back After Checking the Price"), Tue 8 Dec 21:00 ("11 Years. Badge Denied.").
+  - (Deleted from Buffer 5 Dec at Kenny's request, all 7 TikToks to 11 Dec.) Small Win TikTok was: Sun 6 Dec 15:00 ("Pretend to Check Your Phone"), Mon 7 Dec 19:00 ("Put Back After Checking the Price"), Tue 8 Dec 21:00 ("11 Years. Badge Denied.").
   - Money Map FB Reels: Sun 6 Dec 16:00 ("Why a $99 Flight Costs $187 at Checkout"), Tue 8 Dec 23:00 ("Why Canceling a $12 Subscription Takes 9 Clicks").
 - 1 Dec 2026 Money Map "The Real Receipt" Ep 1 (Car Insurance) + cross-channel fixes:
   - Posted 10 missing first-comment engagement questions via YouTube API on live Small Win Films (4 videos) and Money Map (6 videos); saved checklist in claude/pinned-comments-2026-12-01.txt; updated claude/analytics-lessons.md with Review 2 (1 Dec 2026) rules.
@@ -79,3 +79,5 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
 
 ## TikTok pause (5 Dec 2026)
 No new TikTok posts are scheduled for now. The 7 already in Buffer run to Fri 11 Dec unless Kenny cancels. FYP diagnostics and idea scoring: python3 tools/tiktok_stats.py report; python3 tools/tiktok_fyp.py audit|trends|suggest|score.
+
+- 5 Dec 2026 TikTok revamp: 4 new 20s TikToks built and QA-passed (see claude/film-log.md), in Drive folder TikTok Revamp 5 Dec 2026, NOT yet scheduled (awaiting Kenny's OK on slots and public link for Buffer). Money Map ideas 7 to 12 are parked (not for TikTok).
