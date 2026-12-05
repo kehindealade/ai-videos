@@ -82,7 +82,7 @@ def cmd_schedule(args):
         video_obj["thumbnailUrl"] = args.thumb_url
 
     if ch["service"] == "tiktok":
-        meta = {"tiktok": {"title": (args.title or text)[:90], "isAiGenerated": False}}
+        meta = {"tiktok": {"title": (args.title or text)[:90], "isAiGenerated": bool(args.ai)}}
     else:
         fb_meta = {"type": "reel"}
         if first_comment:
@@ -135,6 +135,7 @@ def main():
     ps.add_argument("--first-comment")
     ps.add_argument("--comment-file")
     ps.add_argument("--publish-at", help="ISO time e.g. 2026-12-01T23:00:00+01:00 (omit to addToQueue)")
+    ps.add_argument("--ai", action="store_true", help="Mark TikTok post as AI-generated (realistic AI voice)")
 
     args = p.parse_args()
     if args.cmd == "channels":

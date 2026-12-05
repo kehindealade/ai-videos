@@ -33,7 +33,7 @@ No secrets are in this file. Read START-HERE.md and AGENTS.md first, then this.
   10 why your bank shows pending for 3 days (Money Map)
   11 grocery receipt trick, bottom 3 lines (Money Map)
   12 things that feel illegal but are not: returning without a receipt (Money Map)
-- Next: Kenny picks, run the repetition and policy gate, send full scripts for his go, then build 18 to 22s videos (payoff in 2s, loop-back end, one-question caption).
+- Done 5 Dec: built 4 x 20s Small Win TikToks (typed-9-times, last-one-percent, forgotten-14-months, you-too-waiter), QA-passed, uploaded & shared on Drive (`1khS39pKaDLIZnvgJkAqM0-hipbrvnB_s`), scheduled on Buffer with `--ai` for 7, 9, 11, 13 Dec WAT, and synced to Google Calendar. Added `--ai` flag to `tools/buffer_reels.py`.
 
 ## Open items
 - Thumbnails for 6 older Longs still need illustrated art: 8_DTbdUUeag, cpkgsLCPb0o, 8jR4VSKJW10, _tfBiK2TYwE, XWSeKhpOvuI, c-nXIXzdTTo. The image generator quota was exhausted on 4 Dec.

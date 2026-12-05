@@ -295,4 +295,4 @@ Engine claude/small-win-tt-batch-engine/ (tt_common.py + tt1..tt4). Each video h
 - 3 "14 Months of Nothing": Ledger paper + bank green, statement scroll, flipping calendar, stamp. Voice af_nova+bm_george 0.58. Cover: subject left, text right "STILL PAYING?"
 - 4 "You Too": Terracotta diner + teal, flat cartoon adults, cringe meter. Voice am_fenrir+bf_isabella 0.41. Cover: wide low-angle, text bottom "DON'T."
 Hooks: "Nine drafts. Still not sent." / "One percent. Pick one thing." / "Fourteen months. Never opened." / "He said enjoy. I said you too."
-Proposed TikTok slots (not yet scheduled, awaiting Kenny): Mon 7 Dec 18:00, Wed 9 Dec 21:00, Fri 11 Dec 19:00, Sun 13 Dec 18:00 WAT. Drive: Renders/Small Win Films/Facebook-TikTok/TikTok Revamp 5 Dec 2026 (1khS39pKaDLIZnvgJkAqM0-hipbrvnB_s).
+Scheduled TikTok slots (`--ai` enabled in Buffer): Mon 7 Dec 18:00 (`6b148d1c1835e1e9e9efab73`), Wed 9 Dec 21:00 (`6b148d1f1835e1e9e9efac52`), Fri 11 Dec 19:00 (`6b148d211835e1e9e9efad20`), Sun 13 Dec 18:00 WAT (`6b148d24917a597feb6328e0`). Drive: Renders/Small Win Films/Facebook-TikTok/TikTok Revamp 5 Dec 2026 (1khS39pKaDLIZnvgJkAqM0-hipbrvnB_s). Synced to Google Calendar.

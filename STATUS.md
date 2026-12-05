@@ -80,4 +80,9 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
 ## TikTok pause (5 Dec 2026)
 No new TikTok posts are scheduled for now. The 7 already in Buffer run to Fri 11 Dec unless Kenny cancels. FYP diagnostics and idea scoring: python3 tools/tiktok_stats.py report; python3 tools/tiktok_fyp.py audit|trends|suggest|score.
 
-- 5 Dec 2026 TikTok revamp: 4 new 20s TikToks built and QA-passed (see claude/film-log.md), in Drive folder TikTok Revamp 5 Dec 2026, NOT yet scheduled (awaiting Kenny's OK on slots and public link for Buffer). Money Map ideas 7 to 12 are parked (not for TikTok).
+- 5 Dec 2026 TikTok revamp: 4 new 20s TikToks built, QA-passed (all 10 checks verified), shared on Drive (`1khS39pKaDLIZnvgJkAqM0-hipbrvnB_s`), scheduled on `@smallwinfilms` via Buffer with `--ai` (realistic AI voice), and synced to Google Calendar:
+  - "The Reply You Typed 9 Times": Mon 7 Dec 18:00 WAT (Buffer `6b148d1c1835e1e9e9efab73`, Cal `38k03o585pdct9grja0m14kfu8`)
+  - "Your Last 1 Percent": Wed 9 Dec 21:00 WAT (Buffer `6b148d1f1835e1e9e9efac52`, Cal `n3p82u8nmbovqhf6g10oedhdsk`)
+  - "14 Months of Nothing": Fri 11 Dec 19:00 WAT (Buffer `6b148d211835e1e9e9efad20`, Cal `sbm6u5m5vp91bancsc4nhhee4s`)
+  - "You Too": Sun 13 Dec 18:00 WAT (Buffer `6b148d24917a597feb6328e0`, Cal `f9s9a54e9svvk7gip35gihv10g`)
+  - Money Map ideas 7 to 12 are parked (not for TikTok).
