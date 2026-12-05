@@ -76,3 +76,6 @@ Sources: claude/build-plan-2026-11-21.md, claude/build-plan-2026-11-24.md, memor
 - All 54 upcoming scheduled YouTube, Facebook, and TikTok posts (through 22 Dec 2026, including the 3-4 Dec Small Win 22s A/B vertical batch across TikTok, FB Reels & YouTube Shorts, and the 4 Dec Money Map Hotel Resort Fees Ep 2 set) are synced to Google Calendar (aladekekhindee@gmail.com, Africa/Lagos) with Studio links, Drive links, Related Video reminders, and first-comment reminders.
 - Live status across all 4 accounts verified directly via YouTube, Meta, and Buffer APIs.
 
+
+## TikTok pause (5 Dec 2026)
+No new TikTok posts are scheduled for now. The 7 already in Buffer run to Fri 11 Dec unless Kenny cancels. FYP diagnostics and idea scoring: python3 tools/tiktok_stats.py report; python3 tools/tiktok_fyp.py audit|trends|suggest|score.
