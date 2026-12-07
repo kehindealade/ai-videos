@@ -13,7 +13,7 @@ No secrets are in this file. Read START-HERE.md and AGENTS.md first, then this.
 
 ## Done recently
 - Small Win 22s batch (Ep 6 to 8) scheduled on TikTok to 11 Dec, FB Reels 13 to 17 Dec, YT Shorts G2EJEVwuwC4, CSkTjXKAA98, c2RgdNJUsIo.
-- Money Map Real Receipt Ep 2 (hotel fees): FB Reel 15 Dec, YT Long NsKG3HG09tU 16 Dec, YT Short tUVutEgS-48 18 Dec.
+- Money Map Real Receipt Ep 2 (hotel fees): FB Reel 16 Dec 14:00 WAT, YT Long NsKG3HG09tU 16 Dec, YT Short tUVutEgS-48 18 Dec.
 - Tools added: tools/seo_studio.py, tools/tiktok_fyp.py (audit, trends, score, suggest), qa.py upgrades (hard gate 10).
 - First comments posted on all live videos as of 5 Dec (run `python3 tools/yt_upload.py comment-audit` each session).
 
