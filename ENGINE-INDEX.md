@@ -65,6 +65,7 @@ General pattern: pycairo draws each frame, frames are piped to ffmpeg, audio is 
 | tools/tiktok_stats.py | Buffer GraphQL API TikTok analytics reporter (saves CSVs to claude/yt-stats/out/tiktok/) |
 | tools/trends.py | Free live trends & topic discovery (Google Trends US, Google News RSS, YT/Web autocomplete) |
 | tools/restore_creds.py | Saves and restores YouTube/Facebook/Buffer tokens from private Drive root (ai-videos-secrets.json) |
+| tools/gfx_fx.py | Shared pycairo graphics helper: PIL Gaussian blur/glow/drop shadow/frosted glass cards, auto-wrap text (48px QA floor), and lightweight numpy 3D projection/mesh shading |
 | tools/manifest.py | Rebuilds MANIFEST.md (which project files are copied or pending) |
 
 Free YouTube autocomplete without sign-in: curl "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&q=<phrase>"
