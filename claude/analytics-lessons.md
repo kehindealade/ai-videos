@@ -52,3 +52,19 @@ Rules added from 3 Dec 2026 review:
 17. Short 4 to 7 day iteration batches: stop building 20 days ahead blindly while channels are under 100 followers. Build 3 to 4 videos (4 to 7 days of runway), pull full YT/FB/TikTok stats, double down on what holds past 10s, and cut what gets swiped at 2s.
 
 
+
+## Review 4: 7 Dec 2026 (live YT + FB + TikTok pull)
+
+Key numbers (7 Dec 2026):
+- Money Map YT: 4 subs, 261 views (11 videos). Printer Ink 105 views vs macro/policy topics (Social Security 19, China debt 14, Black Friday 15).
+- Small Win YT: 1 sub, 953 views (11 videos). Two Cups 290 views, Posted a Photo 265 views, Bad Day 114 views.
+- Money Map FB: 83 follows, 811 media views. Bitcoin 197 plays (8.5s avg), Thanksgiving 179 plays, Printer 132 plays. Early Dec slots dipped to 1 to 5 plays.
+- Small Win FB: 1 follow, 1,040 media views. Nov stories hit 224 to 244 plays (1.8 to 5.9s avg); early Dec dipped to 2 to 10 plays.
+- Small Win TikTok: 1,056 views across 8 posts, 0 shares, 0 comments, 3.6 to 6.8s avg watch.
+
+Hard rules added from 7 Dec 2026 review (also stored as AGENTS.md Rule 22):
+18. 3-second swipe defense + loop-back: every vertical (18 to 22s) must have a visual pattern interrupt at 2.5 to 4.0s and a 1.5s loop-back into frame 0.
+19. Sendable/debate trigger + manual first comment: every vertical script needs one shareable or split-choice moment plus a specific 1-line question posted immediately after publish on TikTok/FB.
+20. Concrete next-episode cliffhanger for subs/follows: replace generic "Follow for more" endings with a specific 2s tease of the next episode, and link every YT Short to its companion Long via Related Video.
+21. Money Map everyday consumer traps only on YT Long: prioritize "Why X Costs So Much" and hidden-fee breakdowns over macro/policy topics.
+22. Facebook Reels morning US slots: schedule FB Reels on Wed 14:00 WAT (8 a.m. ET), Thu 15:00 WAT (9 a.m. ET), and Sun 16:00 WAT (10 a.m. ET) per Buffer's 14M-post study.
