@@ -38,3 +38,5 @@ No secrets are in this file. Read START-HERE.md and AGENTS.md first, then this.
 ## Open items
 - Thumbnails for 6 older Longs still need illustrated art: 8_DTbdUUeag, cpkgsLCPb0o, 8jR4VSKJW10, _tfBiK2TYwE, XWSeKhpOvuI, c-nXIXzdTTo. The image generator quota was exhausted on 4 Dec.
 - `set-thumb` is not in tools/yt_upload.py (an edit failed); thumbnails were set inline in Python.
+
+- 8 Dec 2026: TikTok Revamp v2 (4 x 15-17s using `tools/gfx_fx.py` + Standard Chatterbox `ChatterboxTTS`) replaced the 3 remaining old TikToks in Buffer; scheduled 9, 11, 13, 15 Dec WAT, Drive `1KAMKdvoWaqe0AWldMi9TL0xQHIrwNkd9`, synced to Google Calendar. Hard Rule 23 updated: Standard Chatterbox (`ChatterboxTTS`, NEVER Turbo) is mandatory default TTS.

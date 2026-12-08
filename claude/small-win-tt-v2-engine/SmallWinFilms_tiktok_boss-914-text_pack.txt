@@ -1,0 +1,18 @@
+SMALL WIN FILMS - UPLOAD PACK (TIKTOK REVAMP V2)
+Title: The 9:14 PM Boss Text
+Length: 15.0s tight vertical (Standard ChatterboxTTS VO hook + 0.4s silence drop + tools/gfx_fx.py)
+Spoken hook: "Nine fourteen on a Sunday night, and he actually texted this."
+Voice: af_alloy+am_liam 0.43 (Standard ChatterboxTTS, Kokoro blend ref >=5s)
+Buffer AI tag: false (per Kenny's instruction)
+Slot (Lagos WAT): Wed 9 Dec 2026, 19:00 WAT
+
+=== TIKTOK CAPTION ===
+9:14 pm on a Sunday. Do you send that reply or stay quiet? #worklife #corporatehumor #relatable #smallwinfilms
+
+=== FIRST COMMENT (post manually right after publish) ===
+What is the latest hour a boss has ever texted you?
+
+=== FILE NAMES ===
+Video: SmallWinFilms_tiktok_boss-914-text.mp4
+Cover: SmallWinFilms_tiktok-cover_boss-914-text.png
+Pack:  SmallWinFilms_tiktok_boss-914-text_pack.txt

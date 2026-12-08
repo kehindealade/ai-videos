@@ -1,0 +1,18 @@
+SMALL WIN FILMS - UPLOAD PACK (TIKTOK REVAMP V2)
+Title: The $1,200 Deposit Text
+Length: 15.5s tight vertical (Standard ChatterboxTTS VO hook + 0.4s silence drop + tools/gfx_fx.py)
+Spoken hook: "He tried to keep twelve hundred dollars until she sent one photo."
+Voice: bf_alice+af_aoede 0.51 (Standard ChatterboxTTS, Kokoro blend ref >=5s)
+Buffer AI tag: false (per Kenny's instruction)
+Slot (Lagos WAT): Fri 11 Dec 2026, 19:00 WAT
+
+=== TIKTOK CAPTION ===
+One timestamped photo saved $1,200 in 30 seconds. #renting #adulting #smallwins #smallwinfilms
+
+=== FIRST COMMENT (post manually right after publish) ===
+Has a landlord ever tried to keep your deposit for something already there?
+
+=== FILE NAMES ===
+Video: SmallWinFilms_tiktok_deposit-1200-text.mp4
+Cover: SmallWinFilms_tiktok-cover_deposit-1200-text.png
+Pack:  SmallWinFilms_tiktok_deposit-1200-text_pack.txt

@@ -1,0 +1,18 @@
+SMALL WIN FILMS - UPLOAD PACK (TIKTOK REVAMP V2)
+Title: The Friday Beach Photo
+Length: 17.0s tight vertical (Standard ChatterboxTTS VO hook + 0.4s silence drop + tools/gfx_fx.py)
+Spoken hook: "You covered their Friday shift for an emergency, then saw this."
+Voice: af_jessica+bm_fable 0.53 (Standard ChatterboxTTS, Kokoro blend ref >=5s)
+Buffer AI tag: false (per Kenny's instruction)
+Slot (Lagos WAT): Tue 15 Dec 2026, 19:00 WAT
+
+=== TIKTOK CAPTION ===
+Covered their Friday 'emergency' and saw their beach story 3 hours later. A or B? #coworkers #worklife #relatable #smallwinfilms
+
+=== FIRST COMMENT (post manually right after publish) ===
+A or B? And would you ever cover for them again?
+
+=== FILE NAMES ===
+Video: SmallWinFilms_tiktok_friday-beach-photo.mp4
+Cover: SmallWinFilms_tiktok-cover_friday-beach-photo.png
+Pack:  SmallWinFilms_tiktok_friday-beach-photo_pack.txt

@@ -1,0 +1,18 @@
+SMALL WIN FILMS - UPLOAD PACK (TIKTOK REVAMP V2)
+Title: Split It Evenly?
+Length: 16.5s tight vertical (Standard ChatterboxTTS VO hook + 0.4s silence drop + tools/gfx_fx.py)
+Spoken hook: "He ordered a sixty-five dollar steak, then said let's split it evenly."
+Voice: am_echo+bm_daniel 0.46 (Standard ChatterboxTTS, Kokoro blend ref >=5s)
+Buffer AI tag: false (per Kenny's instruction)
+Slot (Lagos WAT): Sun 13 Dec 2026, 18:00 WAT
+
+=== TIKTOK CAPTION ===
+You had $18 pasta. They had steak and 3 drinks. A or B? #dinnerbill #adulting #debate #smallwinfilms
+
+=== FIRST COMMENT (post manually right after publish) ===
+Be honest: are you picking A or B at the table?
+
+=== FILE NAMES ===
+Video: SmallWinFilms_tiktok_split-bill-evenly.mp4
+Cover: SmallWinFilms_tiktok-cover_split-bill-evenly.png
+Pack:  SmallWinFilms_tiktok_split-bill-evenly_pack.txt

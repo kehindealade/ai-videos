@@ -86,3 +86,9 @@ No new TikTok posts are scheduled for now. The 7 already in Buffer run to Fri 11
   - "14 Months of Nothing": Fri 11 Dec 19:00 WAT (Buffer `6b148d211835e1e9e9efad20`, Cal `sbm6u5m5vp91bancsc4nhhee4s`)
   - "You Too": Sun 13 Dec 18:00 WAT (Buffer `6b148d24917a597feb6328e0`, Cal `f9s9a54e9svvk7gip35gihv10g`)
   - Money Map ideas 7 to 12 are parked (not for TikTok).
+
+- 8 Dec 2026 TikTok Revamp v2 (2 Text-Message Micro-Dramas + 2 'Who Is Wrong Here?' Dilemmas, 15 to 17s, Standard ChatterboxTTS VO hooks + tools/gfx_fx.py): replaced the 3 remaining old TikToks in Buffer, QA-passed (all 10 checks), uploaded & shared on Drive (`1KAMKdvoWaqe0AWldMi9TL0xQHIrwNkd9`), scheduled on `@smallwinfilms` (`isAiGenerated: false`), and synced to Google Calendar:
+  - "The 9:14 PM Boss Text": Wed 9 Dec 19:00 WAT (Buffer `6b18660cfb358b5ce7117177`, Cal `sc3ooe457q2us8448vahvjt59g`)
+  - "The $1,200 Deposit Text": Fri 11 Dec 19:00 WAT (Buffer `6b18660e1079a77f742f676e`, Cal `s4hr12i84sdrd070a6462miv90`)
+  - "Split It Evenly?": Sun 13 Dec 18:00 WAT (Buffer `6b186611d7cefb6305c1696b`, Cal `05ffi3erbsff4s2p067he47oho`)
+  - "The Friday Beach Photo": Tue 15 Dec 19:00 WAT (Buffer `6b186614c43757fab5f5c8e8`, Cal `1jt4i7nkoik5neb1gnqq1i4gv8`)
